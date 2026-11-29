@@ -1,0 +1,241 @@
+---
+import "../styles/site.css";
+import { liveHubs, origin, language } from "../lib/catalog";
+import Brand from "./Brand.astro";
+import Icon from "./Icon.astro";
+interface Crumb {
+  name: string;
+  url: string;
+}
+interface Props {
+  title: string;
+  description: string;
+  crumbs?: Crumb[];
+  type?: string;
+  noindex?: boolean;
+  schema?: Record<string, unknown>;
+  shareImage?: string;
+}
+const {
+  title,
+  description,
+  crumbs = [],
+  type = "WebPage",
+  noindex = false,
+  schema = {},
+  shareImage = "/media/hero.webp",
+} = Astro.props;
+const path = Astro.url.pathname === "/404/" ? "/404.html" : Astro.url.pathname;
+const canonical = new URL(path, origin).href;
+const pageTitle = path === "/" ? title : `${title} | Sportnovation`;
+const org = {
+  "@type": "Organization",
+  "@id": `${origin}/#publisher`,
+  name: "Sportnovation",
+  url: `${origin}/about/`,
+};
+const site = {
+  "@type": "WebSite",
+  "@id": `${origin}/#website`,
+  name: "Sportnovation",
+  url: `${origin}/`,
+  inLanguage: language,
+  publisher: { "@id": org["@id"] },
+};
+const primary = {
+  "@type": type,
+  "@id": `${canonical}#main`,
+  url: canonical,
+  name: title,
+  description,
+  inLanguage: language,
+  isPartOf: { "@id": site["@id"] },
+  ...schema,
+};
+const graph: Record<string, unknown>[] = [org, site, primary];
+if (crumbs.length)
+  graph.push({
+    "@type": "BreadcrumbList",
+    itemListElement: [{ name: "Home", url: "/" }, ...crumbs].map((c, i) => ({
+      "@type": "ListItem",
+      position: i + 1,
+      name: c.name,
+      item: new URL(c.url, origin).href,
+    })),
+  });
+const google = import.meta.env.PUBLIC_GOOGLE_SITE_VERIFICATION;
+const bing = import.meta.env.PUBLIC_BING_SITE_VERIFICATION;
+---
+
+<!doctype html>
+<html lang={language}>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>{pageTitle}</title>
+    <meta name="description" content={description} />
+    <meta
+      name="robots"
+      content={noindex ? "noindex,follow" : "index,follow,max-image-preview:large"}
+    />
+    {!noindex && <link rel="canonical" href={canonical} />}
+    <meta property="og:type" content={type === "Article" ? "article" : "website"} />
+    <meta property="og:title" content={pageTitle} />
+    <meta property="og:description" content={description} />
+    <meta property="og:site_name" content="Sportnovation" />
+    <meta property="og:url" content={canonical} />
+    <meta property="og:image" content={origin + shareImage} />
+    <meta name="twitter:card" content="summary_large_image" />
+    {google && <meta name="google-site-verification" content={google} />}
+    {bing && <meta name="msvalidate.01" content={bing} />}
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <script
+      is:inline
+      type="application/ld+json"
+      set:html={JSON.stringify({ "@context": "https://schema.org", "@graph": graph }).replace(
+        /</g,
+        "\\u003c",
+      )}
+    />
+  </head>
+  <body>
+    <a class="skip" href="#content">
+      Skip to content
+    </a>
+    <header class="masthead">
+      <div class="wrap mast-row">
+        <Brand />
+        <nav class="desktop-nav" aria-label="Main">
+          <a class:list={[["/", "/library/"].includes(path) && "active"]} href="/library/">
+            Library
+          </a>
+          <details class="nav-drop">
+            <summary>
+              Disciplines <Icon name="chevron" size={13} />
+            </summary>
+            <div class="drop-panel">
+              {liveHubs.map((h) => (
+                <a href={`/${h.slug}/`}>
+                  <Icon name={h.icon} />
+                  {h.name}
+                </a>
+              ))}
+            </div>
+          </details>
+          <a class:list={[path.startsWith("/tools/") && "active"]} href="/tools/">
+            Calculators
+          </a>
+          <a class:list={[path.startsWith("/about/") && "active"]} href="/about/">
+            About
+          </a>
+        </nav>
+        <div class="head-actions">
+          <a class="search-link" href="/search/" aria-label="Search the library">
+            <Icon name="search" size={17} />
+            <span>Search</span>
+            <kbd>/</kbd>
+          </a>
+          <details class="mobile-nav nav-drop">
+            <summary aria-label="Navigation menu">
+              <Icon name="menu" />
+            </summary>
+            <nav aria-label="Mobile navigation" class="drop-panel">
+              <a href="/library/">Full library</a>
+              {liveHubs.map((h) => (
+                <a href={`/${h.slug}/`}>{h.name}</a>
+              ))}
+              <a href="/about/">About</a>
+            </nav>
+          </details>
+        </div>
+      </div>
+    </header>
+    <main id="content" tabindex="-1">
+      {crumbs.length > 0 && (
+        <nav class="wrap crumbs" aria-label="Breadcrumb">
+          <ol>
+            <li>
+              <a href="/">Home</a>
+            </li>
+            {crumbs.map((c, i) => (
+              <li>
+                {i === crumbs.length - 1 ? (
+                  <span aria-current="page">{c.name}</span>
+                ) : (
+                  <a href={c.url}>{c.name}</a>
+                )}
+              </li>
+            ))}
+          </ol>
+        </nav>
+      )}
+      <slot />
+    </main>
+    <footer>
+      <div class="wrap">
+        <div class="foot-main">
+          <div>
+            <Brand />
+            <p>The sports science reference library.</p>
+          </div>
+          <nav aria-label="Project information">
+            <a href="/about/">About</a>
+            <a href="/editorial-policy/">Editorial policy</a>
+            <a href="/privacy/">Privacy</a>
+            <a href="/contact/">Contact</a>
+          </nav>
+        </div>
+        <div class="foot-base">
+          <span>© 2026 Sportnovation</span>
+          <a href="/library/">Library index</a>
+        </div>
+      </div>
+    </footer>
+    <script>
+      const menus = document.querySelectorAll<HTMLDetailsElement>(".nav-drop");
+      document.addEventListener("keydown", (event) => {
+        if (event.key === "Escape")
+          for (const m of menus) {
+            if (m.open) {
+              m.open = false;
+              m.querySelector("summary")?.focus();
+            }
+          }
+        if (
+          event.key === "/" &&
+          !event.ctrlKey &&
+          !event.metaKey &&
+          !event.altKey &&
+          !(
+            event.target instanceof HTMLElement &&
+            (event.target.matches("input,textarea,select") || event.target.isContentEditable)
+          )
+        ) {
+          event.preventDefault();
+          const input = document.querySelector<HTMLInputElement>("#search-input");
+          if (input) input.focus();
+          else location.assign("/search/");
+        }
+      });
+      document.addEventListener("click", (event) => {
+        for (const m of menus)
+          if (event.target instanceof Node && !m.contains(event.target)) m.open = false;
+        const link =
+          event.target instanceof Element
+            ? event.target.closest<HTMLAnchorElement>("a[data-athorix]")
+            : null;
+        if (link)
+          document.dispatchEvent(
+            new CustomEvent("sportnovation:referral", {
+              detail: {
+                path: location.pathname,
+                placement: link.dataset.athorix,
+                discipline: location.pathname.split("/")[1] || "home",
+                type: link.dataset.kind || "page",
+              },
+            }),
+          );
+      });
+    </script>
+  </body>
+</html>

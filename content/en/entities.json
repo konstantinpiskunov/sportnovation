@@ -1,0 +1,17 @@
+[
+  {"id":"ankle","type":"Joint","name":"Ankle joint","region":"lower-limb","guide":"ankle-dorsiflexion","entries":["knee-to-wall-test","ankle-dorsiflexion","standing-calf-stretch","supported-calf-raise"]},
+  {"id":"hip","type":"Joint","name":"Hip joint","region":"lower-limb","guide":"hip-internal-rotation","entries":["hip-internal-rotation","single-leg-squat-test","overhead-squat-test"]},
+  {"id":"shoulder","type":"Joint","name":"Shoulder complex","region":"upper-limb","guide":"shoulder-range-of-motion","entries":["shoulder-range-of-motion","cross-body-shoulder-stretch","band-external-rotation"]},
+  {"id":"lower-limb","type":"BodyRegion","name":"Lower limb","entries":["standing-long-jump-test","star-excursion-balance-test","four-stage-balance-test"]},
+  {"id":"upper-limb","type":"BodyRegion","name":"Upper limb","entries":["cross-body-shoulder-stretch","band-external-rotation"]},
+  {"id":"gastrocnemius","type":"Muscle","name":"Gastrocnemius","region":"lower-limb","entries":["standing-calf-stretch","supported-calf-raise"]},
+  {"id":"squat","type":"MovementPattern","name":"Squat pattern","guide":"overhead-squat-test","entries":["single-leg-squat-test","overhead-squat-test","dynamic-knee-valgus"]},
+  {"id":"limited-dorsiflexion","type":"FunctionalLimitation","name":"Limited ankle dorsiflexion","guide":"ankle-dorsiflexion","entries":["knee-to-wall-test","ankle-dorsiflexion"]},
+  {"id":"medial-knee-motion","type":"MovementCompensation","name":"Medial knee motion","guide":"dynamic-knee-valgus","entries":["single-leg-squat-test","overhead-squat-test","dynamic-knee-valgus"]},
+  {"id":"athletics","type":"Sport","name":"Athletics","entries":["standing-long-jump-test","jump-height-measurement"]},
+  {"id":"reach-score","type":"Metric","name":"Normalized reach distance","unit":"% of stance-limb length","guide":"normalized-reach-calculator","entries":["star-excursion-balance-test","normalized-reach-calculator"]},
+  {"id":"asymmetry-score","type":"Metric","name":"Interlimb difference","unit":"% of the larger value","guide":"asymmetry-calculator","entries":["movement-asymmetry","asymmetry-calculator"]},
+  {"id":"force","type":"Metric","name":"Ground reaction force","unit":"N","guide":"force-plates","entries":["force-plates","impulse-and-momentum","jump-height-measurement"]},
+  {"id":"video-analysis","type":"Technology","name":"Video-based measurement","guide":"two-dimensional-video-analysis","entries":["markerless-motion-capture","pose-estimation","two-dimensional-video-analysis","opencap-validation"]},
+  {"id":"repeatability","type":"Metric","name":"Measurement repeatability","guide":"test-retest-reliability","entries":["familiarisation-in-testing","test-retest-reliability","limits-of-agreement"]}
+]

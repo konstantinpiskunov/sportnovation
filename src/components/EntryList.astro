@@ -1,0 +1,31 @@
+---
+import type { Entry } from "../lib/catalog";
+import { hubOf, urlOf } from "../lib/catalog";
+import Icon from "./Icon.astro";
+interface Props {
+  items: Entry[];
+  searchable?: boolean;
+}
+const { items, searchable = false } = Astro.props;
+---
+
+<div class="entry-list">
+  {items.map((e) => (
+    <a
+      class="entry-row"
+      href={urlOf(e)}
+      data-result={searchable ? e.slug : undefined}
+      data-hub={searchable ? e.hub : undefined}
+    >
+      <span class="entry-icon">
+        <Icon name={hubOf(e.hub).icon} size={22} />
+      </span>
+      <span class="entry-copy">
+        <small>{hubOf(e.hub).short}</small>
+        <strong>{e.title}</strong>
+        <span>{e.summary}</span>
+      </span>
+      <span class="row-type">{e.kind}</span>
+    </a>
+  ))}
+</div>

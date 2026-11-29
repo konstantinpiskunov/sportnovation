@@ -1,0 +1,1502 @@
+[
+  {
+    "hub": "testing",
+    "slug": "knee-to-wall-test",
+    "title": "Knee-to-Wall Test",
+    "summary": "Measure how far the knee can travel over a planted foot. A wall, a tape measure and a repeatable heel position are all you need.",
+    "category": "mobility-testing",
+    "kind": "Test protocol",
+    "facts": [
+      {
+        "label": "Equipment",
+        "value": "Wall and tape measure"
+      },
+      {
+        "label": "Measure",
+        "value": "Toe-to-wall distance"
+      },
+      {
+        "label": "Unit",
+        "value": "Centimetres"
+      }
+    ],
+    "sources": [
+      "lunge",
+      "ankle-measures"
+    ],
+    "related": [
+      "ankle-dorsiflexion",
+      "standing-calf-stretch",
+      "movement-asymmetry",
+      "test-retest-reliability"
+    ],
+    "sections": [
+      {
+        "heading": "What the distance measures",
+        "paragraphs": [
+          "During a weight-bearing lunge the shin moves forward while the heel stays on the ground. The farthest foot position at which the knee can still reach the wall gives a practical measure of available ankle movement under load."
+        ]
+      },
+      {
+        "heading": "How to measure it",
+        "paragraphs": [
+          "Use a bare foot on a firm, level floor. Place a tape perpendicular to the wall with zero at its base."
+        ],
+        "steps": [
+          "Face the wall. Line up the centre of the heel and the big toe with the tape. Use the opposite foot for balance.",
+          "Start close to the wall. Bend the front knee forward along the line until it touches the wall. Keep the whole heel in contact with the floor.",
+          "Move the foot back in small steps and repeat. Narrow down the farthest position that permits a light knee touch with the heel down.",
+          "Read the distance from the wall to the tip of the big toe. Record the side and repeat the same procedure on the opposite foot."
+        ]
+      },
+      {
+        "heading": "Reading the result",
+        "paragraphs": [
+          "A score of 8 cm means the knee reached the wall with the big toe 8 cm away under the recorded conditions. Keep the raw distance for each side. If one attempt reaches farther, check whether the heel lifted, the foot turned out or the knee moved off the line."
+        ]
+      },
+      {
+        "heading": "What a retest can establish",
+        "paragraphs": [
+          "Chisholm and colleagues studied repeatability in people with ankle problems. Their findings support following the same lunge procedure over time. A small change can arise from judgement of the endpoint. Compare like units and conditions before attributing it to training."
+        ]
+      }
+    ]
+  },
+  {
+    "hub": "testing",
+    "slug": "overhead-squat-test",
+    "title": "Overhead Squat Test",
+    "summary": "Observe how the knees, trunk and heels move as a person squats with both arms raised. Record the observation at a defined depth.",
+    "category": "movement-screening",
+    "kind": "Test protocol",
+    "facts": [
+      {
+        "label": "Equipment",
+        "value": "Clear floor"
+      },
+      {
+        "label": "View",
+        "value": "Front and side"
+      },
+      {
+        "label": "Output",
+        "value": "Movement description"
+      }
+    ],
+    "sources": [
+      "ohs",
+      "camera-direction"
+    ],
+    "related": [
+      "single-leg-squat-test",
+      "dynamic-knee-valgus",
+      "two-dimensional-video-analysis"
+    ],
+    "sections": [
+      {
+        "heading": "What to watch",
+        "paragraphs": [
+          "Lifting both arms overhead changes the task compared with a relaxed squat. From the front, the examiner can follow the path of each knee relative to its foot. A side view reveals squat depth, heel contact and the position of the arms and trunk."
+        ]
+      },
+      {
+        "heading": "A repeatable observation",
+        "paragraphs": [
+          "This field sequence describes an unloaded squat. Record the setup before comparing sessions."
+        ],
+        "steps": [
+          "Place the feet about shoulder-width apart on a level surface. Record toe direction and footwear. Raise both arms to a comfortable overhead position.",
+          "Squat at a controlled pace to the agreed, comfortable depth and return to standing. Stop if symptoms appear.",
+          "Observe several repetitions. Keep the viewing position and instructions fixed. If recording two views, identify which repetitions belong to each view."
+        ]
+      },
+      {
+        "heading": "Document the finding",
+        "paragraphs": [
+          "For example, write “right knee moved toward the midline near the bottom on three of five repetitions, front view”. That description preserves the side, timing and frequency. Add whether the heels stayed on the floor and whether depth was consistent."
+        ]
+      },
+      {
+        "heading": "Evidence and limits",
+        "paragraphs": [
+          "Post and colleagues assessed observer ratings of inward knee displacement against motion-analysis data during overhead squats. Their findings concern that feature of that task. An observation can guide a second measurement, such as ankle range, but gives no isolated measure of strength or future injury probability."
+        ]
+      }
+    ],
+    "athorix": true
+  },
+  {
+    "hub": "testing",
+    "slug": "single-leg-squat-test",
+    "title": "Single-Leg Squat Test",
+    "summary": "Watch the pelvis, trunk and stance knee as a person lowers and rises on one leg. Use the same depth and free-leg position on retest.",
+    "category": "movement-screening",
+    "kind": "Test protocol",
+    "facts": [
+      {
+        "label": "Equipment",
+        "value": "Level floor"
+      },
+      {
+        "label": "View",
+        "value": "Front"
+      },
+      {
+        "label": "Output",
+        "value": "Observational record"
+      }
+    ],
+    "sources": [
+      "single-squat",
+      "single-squat-foot"
+    ],
+    "related": [
+      "dynamic-knee-valgus",
+      "overhead-squat-test",
+      "hip-internal-rotation"
+    ],
+    "sections": [
+      {
+        "heading": "The task",
+        "paragraphs": [
+          "A single-leg squat combines balance with controlled flexion and extension of the stance leg. An examiner can observe changes in pelvis height, trunk position and the relationship between the knee and foot while the participant supports their own weight."
+        ]
+      },
+      {
+        "heading": "Set up a repeatable trial",
+        "paragraphs": [
+          "Agree on a comfortable target depth and pace. A fixed camera or observer directly in front makes it easier to compare repetitions."
+        ],
+        "steps": [
+          "Identify the stance leg and lift the opposite foot clear. Choose and record the positions of the arms and free leg.",
+          "Practise the movement. Bend the stance leg toward the target and return to upright. Give both sides the same instructions.",
+          "Watch more than one repetition from the same view. Note the depth, foot contact, balance corrections and timing of any change. Record a touch-down separately."
+        ]
+      },
+      {
+        "heading": "How to describe a result",
+        "paragraphs": [
+          "A change that appears only near the deepest point may disappear on a shallower repetition. Pair each observation with the task conditions. A simple record might read “left pelvis dropped on the second and third right-stance squats near target depth”."
+        ]
+      },
+      {
+        "heading": "Interpretation",
+        "paragraphs": [
+          "Crossley and colleagues found differences in some measures of hip function between adults grouped by clinician-rated squat performance. Individual patterns have multiple possible explanations. A separate study in healthy adults found similar measured ankle dorsiflexion in the groups that passed or failed its squat observation."
+        ]
+      }
+    ],
+    "athorix": true
+  },
+  {
+    "hub": "testing",
+    "slug": "star-excursion-balance-test",
+    "title": "Star Excursion Balance Test",
+    "summary": "Use a three-direction floor reach to measure dynamic balance. Keep the standing foot fixed and record each reach separately.",
+    "category": "movement-screening",
+    "kind": "Test protocol",
+    "facts": [
+      {
+        "label": "Equipment",
+        "value": "Tape and ruler"
+      },
+      {
+        "label": "Directions",
+        "value": "Anterior and two diagonals"
+      },
+      {
+        "label": "Unit",
+        "value": "cm or % of limb length"
+      }
+    ],
+    "sources": [
+      "star"
+    ],
+    "related": [
+      "four-stage-balance-test",
+      "movement-asymmetry",
+      "test-retest-reliability"
+    ],
+    "sections": [
+      {
+        "heading": "Which version is this?",
+        "paragraphs": [
+          "The original star has eight directions. The modified floor test here uses one forward line and two rear diagonals. The rear lines form a right angle with one another, and each is 135 degrees from the forward line. A sliding-block device uses a different contact task."
+        ]
+      },
+      {
+        "heading": "Three-direction protocol",
+        "paragraphs": [
+          "Use the same foot placement at the centre for each comparison. Label reaches from the perspective of the stance leg."
+        ],
+        "steps": [
+          "Demonstrate a forward, backward-inward and backward-outward reach. Allow four practice attempts per direction on each side before scoring, following the Gribble protocol.",
+          "While standing on one leg, reach along the chosen line with the other foot, tap lightly at the farthest controlled point and return to the start.",
+          "Repeat a trial if the reaching foot takes weight, the stance foot shifts or the participant needs a support. Record three valid reaches in each direction.",
+          "Keep the maximum for each direction and identify the stance side. For a relative score, divide reach by the length of the stance limb and multiply by 100. Use the same limb-length landmarks every time."
+        ]
+      },
+      {
+        "heading": "Reading reach scores",
+        "paragraphs": [
+          "A 64 cm reach with an 80 cm limb gives 80% for that direction. Keep raw values alongside relative scores. Practice, body dimensions and the strategy used to return to the start can all affect the result."
+        ]
+      },
+      {
+        "heading": "How far the evidence travels",
+        "paragraphs": [
+          "Gribble and colleagues found strong agreement between trained raters testing healthy volunteers. Their finding applies to the defined floor protocol and scoring rules. It supplies no universal injury threshold."
+        ]
+      }
+    ]
+  },
+  {
+    "hub": "testing",
+    "slug": "standing-long-jump-test",
+    "title": "Standing Long Jump Test",
+    "summary": "Measure horizontal jump distance from a two-foot take-off. The landing mark and attempt rule matter as much as the tape measure.",
+    "category": "performance-testing",
+    "kind": "Test protocol",
+    "facts": [
+      {
+        "label": "Equipment",
+        "value": "Tape and take-off line"
+      },
+      {
+        "label": "Score",
+        "value": "Best of two valid jumps"
+      },
+      {
+        "label": "Unit",
+        "value": "Centimetres"
+      }
+    ],
+    "sources": [
+      "yfit",
+      "long-jump"
+    ],
+    "related": [
+      "jump-height-measurement",
+      "impulse-and-momentum",
+      "familiarisation-in-testing"
+    ],
+    "sections": [
+      {
+        "heading": "What the jump captures",
+        "paragraphs": [
+          "The standing long jump is a field measure of horizontal jumping performance used in the Youth Fitness International Test battery. Distance reflects the combined take-off and landing strategy. Converting a tape measurement directly into watts would require additional information."
+        ]
+      },
+      {
+        "heading": "Field protocol",
+        "paragraphs": [
+          "Use a clear, non-slip approach and landing area, with enough distance beyond the expected landing. Take time to warm up and demonstrate the landing."
+        ],
+        "steps": [
+          "Mark a straight take-off line. Stand just behind it with both feet parallel, leaving the toes clear of the line.",
+          "Bend the hips and knees, swing the arms and jump forward from both feet together. Land on both feet and hold the position long enough for measurement.",
+          "Measure straight from the take-off line to the back of the heel closest to the line. Repeat an invalid attempt, such as a backward fall or hand contact behind the feet.",
+          "Take two valid jumps and record the better distance. Keep both attempts, the units and the floor surface in the session notes."
+        ]
+      },
+      {
+        "heading": "Comparing sessions",
+        "paragraphs": [
+          "Footwear, arm-swing instructions and the ability to hold a landing affect the score. Wakai and Linthorne showed that body configuration at take-off and landing contributes to the measured distance. A longer result can therefore reflect a technical change as well as a change in physical capacity."
+        ]
+      }
+    ]
+  },
+  {
+    "hub": "testing",
+    "slug": "thirty-second-chair-stand",
+    "title": "30-Second Chair Stand",
+    "summary": "Count repeated rises from a standard chair in 30 seconds using the CDC STEADI protocol for older adults.",
+    "category": "performance-testing",
+    "kind": "Test protocol",
+    "facts": [
+      {
+        "label": "Equipment",
+        "value": "Armless chair and timer"
+      },
+      {
+        "label": "Seat height",
+        "value": "17 in / about 43 cm"
+      },
+      {
+        "label": "Score",
+        "value": "Number of stands"
+      }
+    ],
+    "sources": [
+      "chair",
+      "chair-validation"
+    ],
+    "related": [
+      "four-stage-balance-test",
+      "test-retest-reliability"
+    ],
+    "sections": [
+      {
+        "heading": "Purpose and setup",
+        "paragraphs": [
+          "This supervised assessment samples lower-limb strength and endurance during a familiar daily task. Use a stable, straight-backed chair without armrests. The specified seat height matters because changing it changes the distance the participant has to rise."
+        ]
+      },
+      {
+        "heading": "How the assessor runs the test",
+        "paragraphs": [
+          "Position the chair securely, provide a clear area and stay next to the participant throughout."
+        ],
+        "steps": [
+          "Seat the participant near the middle with both feet supported, back upright and arms crossed over the chest.",
+          "Demonstrate a full rise and a return to sitting. Start a 30-second timer when giving the start signal.",
+          "Count each completed stand. If time expires when the person is more than halfway up, count the final rise under the CDC rule.",
+          "If they need their arms to get up, stop and record zero under this protocol. If the test ends for a different reason, document the reason and how much was completed."
+        ]
+      },
+      {
+        "heading": "Reporting a result",
+        "paragraphs": [
+          "Write the count together with chair height and any deviation from the procedure. A change in seat height, arm assistance or time limit makes the task a different measurement. Use the CDC reference sheet if a clinician needs to interpret the result in the older-adult population it addresses."
+        ]
+      }
+    ]
+  },
+  {
+    "hub": "testing",
+    "slug": "four-stage-balance-test",
+    "title": "Four-Stage Balance Test",
+    "summary": "Time four progressively narrower standing positions in a supervised assessment of static balance from the CDC STEADI programme.",
+    "category": "movement-screening",
+    "kind": "Test protocol",
+    "facts": [
+      {
+        "label": "Equipment",
+        "value": "Stopwatch"
+      },
+      {
+        "label": "Stage duration",
+        "value": "Up to 10 seconds"
+      },
+      {
+        "label": "Setting",
+        "value": "Supervised"
+      }
+    ],
+    "sources": [
+      "balance"
+    ],
+    "related": [
+      "star-excursion-balance-test",
+      "thirty-second-chair-stand"
+    ],
+    "sections": [
+      {
+        "heading": "When to use it",
+        "paragraphs": [
+          "This protocol helps a trained assessor describe how an older adult maintains standing balance as the base of support narrows. Use clear floor space and stand close enough to help immediately. Anyone who requires an aid to stand safely needs an appropriate supervised assessment."
+        ]
+      },
+      {
+        "heading": "The four positions",
+        "paragraphs": [
+          "Demonstrate each stance, assist the person into position, and begin timing after they are steady and you release your support. Their eyes remain open."
+        ],
+        "steps": [
+          "Start with the feet touching side by side.",
+          "For semi-tandem stance, place the inside of one foot so it meets the big toe of the other.",
+          "Place one foot immediately ahead of the other, heel touching toe, for tandem stance.",
+          "For the final position, stand on one foot. Record elapsed time for each stage attempted."
+        ]
+      },
+      {
+        "heading": "Stop and score",
+        "paragraphs": [
+          "Only proceed after ten seconds in the current stance without moving the feet or seeking support. Arms may move for balance. If support is needed or a foot shifts, end the assessment at that stage. Keep the stage and duration together in the record."
+        ]
+      },
+      {
+        "heading": "Interpretation",
+        "paragraphs": [
+          "Two participants may reach tandem stance and still differ in how long they can hold it. A standing task samples a different balance demand from stepping or reaching. Clinicians interpret the observation in the wider context of mobility and falls history."
+        ]
+      }
+    ]
+  },
+  {
+    "hub": "biomechanics",
+    "slug": "movement-asymmetry",
+    "title": "Movement Asymmetry",
+    "summary": "Learn how to describe a left–right difference, choose a denominator and preserve the direction of a change across testing sessions.",
+    "category": "movement-patterns",
+    "kind": "Field guide",
+    "facts": [
+      {
+        "label": "Compare",
+        "value": "The same task on each side"
+      },
+      {
+        "label": "Keep",
+        "value": "Both raw scores"
+      },
+      {
+        "label": "Report",
+        "value": "Magnitude and direction"
+      }
+    ],
+    "sources": [
+      "asymmetry",
+      "asymmetry-method"
+    ],
+    "related": [
+      "star-excursion-balance-test",
+      "knee-to-wall-test",
+      "test-retest-reliability"
+    ],
+    "sections": [
+      {
+        "heading": "Start with the raw values",
+        "paragraphs": [
+          "For two unilateral reach trials, a right score of 60 cm and a left score of 54 cm differ by 6 cm. Using the larger value as the reference gives 100 × 6 ÷ 60, or 10%. Using the mean as the reference gives about 10.5%. Both statements require the denominator to travel with the number."
+        ]
+      },
+      {
+        "heading": "Keep the side attached",
+        "paragraphs": [
+          "Imagine a second session with 54 cm on the right and 60 cm on the left. The unsigned percentage is identical while the higher-scoring side has switched. A chart of percentage alone would conceal the reversal. In a timed task the smaller value may represent better performance, so label the outcome before assigning a direction."
+        ]
+      },
+      {
+        "heading": "Check how stable the difference is",
+        "paragraphs": [
+          "Bishop and colleagues measured asymmetries across different tasks in individuals. The side that produced the larger result depended on the task and metric. Collect repeat trials under the same conditions and examine the variability on each side before drawing a conclusion about an athlete."
+        ]
+      }
+    ]
+  },
+  {
+    "hub": "biomechanics",
+    "slug": "dynamic-knee-valgus",
+    "title": "Dynamic Knee Valgus",
+    "summary": "Describe an inward knee movement during a squat or landing and understand what a front-view recording can establish.",
+    "category": "movement-patterns",
+    "kind": "Field guide",
+    "facts": [
+      {
+        "label": "Common view",
+        "value": "Frontal"
+      },
+      {
+        "label": "Observe",
+        "value": "Task, side and phase"
+      },
+      {
+        "label": "Related measure",
+        "value": "Frontal-plane projection angle"
+      }
+    ],
+    "sources": [
+      "valgus",
+      "single-squat",
+      "monocular-squat"
+    ],
+    "related": [
+      "single-leg-squat-test",
+      "two-dimensional-video-analysis",
+      "overhead-squat-test"
+    ],
+    "sections": [
+      {
+        "heading": "What the observer sees",
+        "paragraphs": [
+          "In a front-view single-leg squat the knee can move toward the body's midline relative to the hip and foot. Clinicians often describe that visual pattern as dynamic knee valgus. The projected position depends on how the thigh, lower leg and pelvis move together in three dimensions."
+        ]
+      },
+      {
+        "heading": "Record a specific event",
+        "paragraphs": [
+          "Mark the stance side and identify a repeatable point such as peak knee flexion. Record the camera view, foot orientation and squat depth. An observation such as “the right knee travels medially in the last third of the descent” allows another observer to find the same event."
+        ]
+      },
+      {
+        "heading": "Limits of a single view",
+        "paragraphs": [
+          "In a study of women with patellofemoral pain, participants with a similar visible pattern used different combinations of hip and knee movement. Another study found weak relationships between frontal knee angles from two-dimensional and three-dimensional analysis in a single-leg squat. The image alone cannot identify a weak muscle or quantify a ligament load."
+        ]
+      }
+    ]
+  },
+  {
+    "hub": "biomechanics",
+    "slug": "impulse-and-momentum",
+    "title": "Impulse and Momentum in Jumping",
+    "summary": "Read the area under a force–time curve and see how net vertical impulse changes take-off velocity.",
+    "category": "kinetics",
+    "kind": "Field guide",
+    "facts": [
+      {
+        "label": "Impulse",
+        "value": "Newton-seconds"
+      },
+      {
+        "label": "Momentum",
+        "value": "kg·m/s"
+      },
+      {
+        "label": "Measure",
+        "value": "Force over time"
+      }
+    ],
+    "sources": [
+      "jump-force"
+    ],
+    "related": [
+      "force-plates",
+      "jump-height-measurement",
+      "standing-long-jump-test"
+    ],
+    "sections": [
+      {
+        "heading": "From force to motion",
+        "paragraphs": [
+          "Impulse adds up force over an interval. For a person standing on a force plate, the plate measures the upward ground reaction force. Subtract body weight to obtain net vertical force. While a person stands still the plate carries their weight, yet the net vertical force averages close to zero."
+        ]
+      },
+      {
+        "heading": "A worked example",
+        "paragraphs": [
+          "Suppose a 70 kg jumper starts still and accumulates 175 N·s of net upward impulse by take-off. Dividing impulse by body mass gives a take-off velocity of 2.5 m/s. Under uniform gravity the resulting rise of the centre of mass after take-off is about 0.32 m. This calculation describes the airborne rise above the take-off position."
+        ]
+      },
+      {
+        "heading": "Why peak force alone is insufficient",
+        "paragraphs": [
+          "A brief, high force and a lower force sustained for longer can have the same impulse. When reading a report, ask for the integration interval, sign convention and whether body weight was removed. A force-time trace from a countermovement includes positive and negative contributions during different phases."
+        ]
+      }
+    ]
+  },
+  {
+    "hub": "mobility",
+    "slug": "ankle-dorsiflexion",
+    "title": "Ankle Dorsiflexion",
+    "summary": "Distinguish loaded ankle motion from a seated range measurement. Knee position, heel contact and units change the meaning of a score.",
+    "category": "ankle",
+    "kind": "Measurement guide",
+    "facts": [
+      {
+        "label": "Region",
+        "value": "Ankle"
+      },
+      {
+        "label": "Loaded measure",
+        "value": "Knee-to-wall distance"
+      },
+      {
+        "label": "Angle measure",
+        "value": "Degrees"
+      }
+    ],
+    "sources": [
+      "ankle-techniques",
+      "ankle-measures",
+      "lunge"
+    ],
+    "related": [
+      "knee-to-wall-test",
+      "standing-calf-stretch",
+      "supported-calf-raise"
+    ],
+    "sections": [
+      {
+        "heading": "How the ankle moves",
+        "paragraphs": [
+          "Dorsiflexion brings the top of the foot toward the shin. With the foot on the floor, the same relative motion is visible as the shin inclining over the foot. The supported lunge allows this to be observed under load in a controlled position."
+        ]
+      },
+      {
+        "heading": "Choose the quantity first",
+        "paragraphs": [
+          "A tape near a wall records the distance from a chosen toe landmark to the wall. An inclinometer on the shin records its angle relative to a reference. A clinician using a goniometer in a seated or lying position measures another configuration again. Keep the method, units, knee position and active or passive condition together."
+        ]
+      },
+      {
+        "heading": "Read two numbers in context",
+        "paragraphs": [
+          "A report of 9 cm on the right and 8 cm on the left gives a one-centimetre difference for that test. It does not tell you the ankle angle in degrees or the structure responsible. Krause and colleagues compared five methods and found that measured range depended on the technique. Start any follow-up with the same method."
+        ]
+      }
+    ]
+  },
+  {
+    "hub": "mobility",
+    "slug": "hip-internal-rotation",
+    "title": "Hip Internal Rotation",
+    "summary": "Identify the direction of hip rotation in sitting and document the pelvis, hip position and endpoint when comparing range.",
+    "category": "hip",
+    "kind": "Measurement guide",
+    "facts": [
+      {
+        "label": "Region",
+        "value": "Hip"
+      },
+      {
+        "label": "Measure",
+        "value": "Angle in degrees"
+      },
+      {
+        "label": "Key reference",
+        "value": "Pelvis and thigh"
+      }
+    ],
+    "sources": [
+      "hip-position",
+      "hip-pelvis"
+    ],
+    "related": [
+      "single-leg-squat-test",
+      "test-retest-reliability",
+      "movement-asymmetry"
+    ],
+    "sections": [
+      {
+        "heading": "Which way does the leg move?",
+        "paragraphs": [
+          "Internal rotation turns the femur inward relative to the pelvis. With the person seated, the hip and knee bent and the thigh pointing forward, the foot swings outward as the femur rotates inward. Looking at the foot alone can lead to a reversed label."
+        ]
+      },
+      {
+        "heading": "What makes a useful record",
+        "paragraphs": [
+          "Note whether the participant moves their own leg or an examiner applies a passive movement. Record the hip-flexion angle, knee position, instrument and the point at which the measurement ends. If the pelvis starts to turn, the lower leg can continue to move while the contribution from the hip changes."
+        ]
+      },
+      {
+        "heading": "Comparing measurements",
+        "paragraphs": [
+          "Researchers have examined seated and supine protocols as separate measurement conditions. A number from a seated active check has a different description from one obtained passively with the person lying down. For a retest, match the setup, side order and endpoint. A difference between sides alone does not explain hip symptoms."
+        ]
+      }
+    ]
+  },
+  {
+    "hub": "mobility",
+    "slug": "shoulder-range-of-motion",
+    "title": "Shoulder Range of Motion",
+    "summary": "Separate shoulder elevation from rotation and record whether the shoulder blade was allowed to move during measurement.",
+    "category": "shoulder",
+    "kind": "Measurement guide",
+    "facts": [
+      {
+        "label": "Region",
+        "value": "Shoulder complex"
+      },
+      {
+        "label": "Unit",
+        "value": "Degrees"
+      },
+      {
+        "label": "Record",
+        "value": "Plane and starting position"
+      }
+    ],
+    "sources": [
+      "shoulder-stabilise",
+      "shoulder-athletes"
+    ],
+    "related": [
+      "cross-body-shoulder-stretch",
+      "band-external-rotation",
+      "limits-of-agreement"
+    ],
+    "sections": [
+      {
+        "heading": "Specify the movement",
+        "paragraphs": [
+          "A reaching task may combine movement at the shoulder joint, shoulder blade and trunk. Write down the movement you actually observe, such as active overhead elevation or passive internal rotation with the arm supported. Calling both measures “shoulder mobility” hides a meaningful difference."
+        ]
+      },
+      {
+        "heading": "Why the shoulder blade matters",
+        "paragraphs": [
+          "As the arm moves, the scapula can move on the rib cage. During a passive rotation measurement an examiner can stabilise the scapula to define an endpoint more specific to the glenohumeral joint. Researchers comparing stabilisation techniques found that the method changed the recorded internal rotation."
+        ]
+      },
+      {
+        "heading": "Keep context with the angle",
+        "paragraphs": [
+          "A useful record gives the side, active or passive method, arm position, scapular stabilisation, instrument and symptoms. For throwing athletes, identify the throwing arm. Studies of professional baseball players describe a specialised population. Their observations need context before comparison with another person's shoulder."
+        ]
+      }
+    ]
+  },
+  {
+    "hub": "exercises",
+    "slug": "standing-calf-stretch",
+    "title": "Standing Calf Stretch",
+    "summary": "Use a wall-supported stance to practise ankle dorsiflexion with the back heel grounded. Knee position changes the stretch.",
+    "category": "mobility-exercises",
+    "kind": "Exercise guide",
+    "facts": [
+      {
+        "label": "Region",
+        "value": "Calf and ankle"
+      },
+      {
+        "label": "Equipment",
+        "value": "Wall"
+      },
+      {
+        "label": "Action",
+        "value": "Supported stretch"
+      }
+    ],
+    "sources": [
+      "foot-program",
+      "calf-stretch",
+      "ankle-techniques"
+    ],
+    "related": [
+      "ankle-dorsiflexion",
+      "knee-to-wall-test",
+      "supported-calf-raise"
+    ],
+    "sections": [
+      {
+        "heading": "Set up the stretch",
+        "paragraphs": [
+          "Place your hands on a wall and step one foot behind you. Point both feet toward the wall. With the back knee straight and heel resting on the floor, shift gently toward the front leg until you feel a comfortable stretch in the rear calf."
+        ]
+      },
+      {
+        "heading": "Choose the variation",
+        "paragraphs": [
+          "Bending the rear knee while keeping the heel down changes the emphasis toward the soleus. For a gentler version, bring the feet closer together or reduce the forward shift. A lifted heel or a turned-out rear foot changes the position. Avoid bouncing or pressing into pain."
+        ]
+      },
+      {
+        "heading": "How to follow up",
+        "paragraphs": [
+          "If the goal is a change in range, select one measurement such as a knee-to-wall distance. Record the same side and the timing of measurement relative to exercise. A sensation of greater stretch and a measured change in range are different observations. Following surgery or injury, use the limits and dose agreed with the treating professional."
+        ]
+      }
+    ]
+  },
+  {
+    "hub": "exercises",
+    "slug": "supported-calf-raise",
+    "title": "Supported Calf Raise",
+    "summary": "Practise ankle plantarflexion by lifting and lowering the heels under control. Match the support and starting surface across sessions.",
+    "category": "strength-exercises",
+    "kind": "Exercise guide",
+    "facts": [
+      {
+        "label": "Region",
+        "value": "Calf"
+      },
+      {
+        "label": "Equipment",
+        "value": "Stable support"
+      },
+      {
+        "label": "Movement",
+        "value": "Heel raise"
+      }
+    ],
+    "sources": [
+      "foot-program",
+      "heel-position"
+    ],
+    "related": [
+      "ankle-dorsiflexion",
+      "standing-calf-stretch",
+      "test-retest-reliability"
+    ],
+    "sections": [
+      {
+        "heading": "What the exercise trains",
+        "paragraphs": [
+          "A calf raise uses the ankle plantarflexors to lift the heels as the forefoot stays on the floor. A supported two-leg version shares the load and makes balance easier to manage. Moving to one leg increases the load on that side."
+        ]
+      },
+      {
+        "heading": "How to perform it",
+        "paragraphs": [
+          "Stand on level ground beside a sturdy counter. Keep weight evenly distributed between the feet for the two-leg version."
+        ],
+        "steps": [
+          "Use the support for balance, then rise smoothly onto the forefeet through a comfortable range.",
+          "Pause briefly at the top and lower both heels under control. Keep the knees and trunk quiet.",
+          "If a clinician or coach has prescribed a single-leg variation, keep the same support within that set and record it separately."
+        ]
+      },
+      {
+        "heading": "Track more than repetitions",
+        "paragraphs": [
+          "A shorter rise can produce more repetitions while doing less work per repetition. Note the start surface, footwear, assistance and approximate heel height. Research on the calf-raise test found that foot starting position affects results. If loading reproduces pain, stop and choose an appropriate assessment before progressing."
+        ]
+      }
+    ]
+  },
+  {
+    "hub": "exercises",
+    "slug": "cross-body-shoulder-stretch",
+    "title": "Cross-Body Shoulder Stretch",
+    "summary": "Guide the upper arm across the chest for a gentle posterior-shoulder stretch while keeping the torso facing forward.",
+    "category": "mobility-exercises",
+    "kind": "Exercise guide",
+    "facts": [
+      {
+        "label": "Region",
+        "value": "Posterior shoulder"
+      },
+      {
+        "label": "Equipment",
+        "value": "None"
+      },
+      {
+        "label": "Action",
+        "value": "Horizontal adduction"
+      }
+    ],
+    "sources": [
+      "shoulder-program",
+      "shoulder-stretch"
+    ],
+    "related": [
+      "shoulder-range-of-motion",
+      "band-external-rotation"
+    ],
+    "sections": [
+      {
+        "heading": "Find the position",
+        "paragraphs": [
+          "Sit or stand with the shoulders relaxed. Bring one arm across the front of the chest, then use the opposite hand to support the upper arm above the elbow. Draw it gently toward the opposite side until a comfortable stretch is felt around the back of the shoulder."
+        ]
+      },
+      {
+        "heading": "Adjust the movement",
+        "paragraphs": [
+          "Reduce the range if the shoulder hikes or the torso rotates to follow the arm. Keep pressure away from the elbow. If the movement causes pain, release it. For someone returning from surgery, the treating team's movement restrictions determine whether the exercise is appropriate."
+        ]
+      },
+      {
+        "heading": "What the evidence tested",
+        "paragraphs": [
+          "McClure and colleagues studied stretching in people selected for a side-to-side difference in shoulder internal rotation. Their outcome was change in measured range over several weeks. To track that same kind of outcome, use a repeatable rotation measurement with the same arm position and stabilisation each time."
+        ]
+      }
+    ]
+  },
+  {
+    "hub": "exercises",
+    "slug": "band-external-rotation",
+    "title": "Shoulder External Rotation with a Band",
+    "summary": "Rotate the forearm outward against a light band while keeping the upper arm near the side and the trunk steady.",
+    "category": "strength-exercises",
+    "kind": "Exercise guide",
+    "facts": [
+      {
+        "label": "Region",
+        "value": "Shoulder rotator cuff"
+      },
+      {
+        "label": "Equipment",
+        "value": "Resistance band and anchor"
+      },
+      {
+        "label": "Action",
+        "value": "External rotation"
+      }
+    ],
+    "sources": [
+      "shoulder-program",
+      "shoulder-emg"
+    ],
+    "related": [
+      "shoulder-range-of-motion",
+      "cross-body-shoulder-stretch"
+    ],
+    "sections": [
+      {
+        "heading": "Set the line of pull",
+        "paragraphs": [
+          "Attach an intact band to a secure anchor at about elbow height. Stand sideways with the working arm farther from the anchor. Bend the elbow to roughly a right angle and keep the upper arm close to the ribs. Start with light tension."
+        ]
+      },
+      {
+        "heading": "Perform and adjust",
+        "paragraphs": [
+          "Turn the forearm away from the body while the elbow stays near the side. Return slowly as the band shortens. Reduce the resistance or motion if the elbow slides back, the torso rotates, or the shoulder lifts to move the hand farther. Comfortable, controlled motion is the endpoint."
+        ]
+      },
+      {
+        "heading": "Record the resistance",
+        "paragraphs": [
+          "Band colour alone is ambiguous across manufacturers. Note the band, distance to the anchor and starting tension. Electromyography studies of external rotation show that upper-arm position is part of the exercise setup. Their measurements describe muscle activity during a task and cannot prescribe an individual rehabilitation load."
+        ]
+      }
+    ]
+  },
+  {
+    "hub": "technology",
+    "slug": "markerless-motion-capture",
+    "title": "Markerless Motion Capture",
+    "summary": "Follow a movement from camera frames to joint-angle estimates. Learn which parts of the measurement depend on a model and camera setup.",
+    "category": "motion-capture",
+    "kind": "Technology guide",
+    "facts": [
+      {
+        "label": "Input",
+        "value": "Video"
+      },
+      {
+        "label": "Common output",
+        "value": "Landmarks and joint angles"
+      },
+      {
+        "label": "Comparison",
+        "value": "Marker-based capture"
+      }
+    ],
+    "sources": [
+      "opencap",
+      "monocular-squat"
+    ],
+    "related": [
+      "pose-estimation",
+      "two-dimensional-video-analysis",
+      "opencap-validation"
+    ],
+    "sections": [
+      {
+        "heading": "From images to movement",
+        "paragraphs": [
+          "Markerless systems estimate body landmarks from images. In a calibrated multi-camera setup, the same landmark seen from different viewpoints can be located in three dimensions. Some systems then fit a biomechanical model to estimate joint angles over time."
+        ]
+      },
+      {
+        "heading": "What changes with the setup",
+        "paragraphs": [
+          "A foot hidden behind the opposite leg may still receive a predicted position. Watching several frames around the event helps identify an abrupt jump or a misplaced landmark. Record camera positions, capture rate, software version, clothing and task if measurements will be compared later."
+        ]
+      },
+      {
+        "heading": "Selecting a measurement",
+        "paragraphs": [
+          "For the timing of a visible event, a side-view recording may be sufficient. A question about out-of-plane motion can call for a validated three-dimensional setup. A force plate measures external force directly. Inferring it from video requires modelling and a separate validation for that output."
+        ]
+      },
+      {
+        "heading": "Read the validation study",
+        "paragraphs": [
+          "Look for the exact joint variable, task, population and comparator. OpenCap's original two-phone validation gives one example of this process. A finding for that configuration cannot establish the accuracy of another camera system or a different movement."
+        ]
+      }
+    ],
+    "athorix": true
+  },
+  {
+    "hub": "technology",
+    "slug": "pose-estimation",
+    "title": "Pose Estimation",
+    "summary": "See how a model places landmarks on an image and why a confident landmark prediction still needs a task-specific measurement check.",
+    "category": "computer-vision",
+    "kind": "Technology guide",
+    "facts": [
+      {
+        "label": "Input",
+        "value": "Image frames"
+      },
+      {
+        "label": "Output",
+        "value": "Landmark coordinates"
+      },
+      {
+        "label": "Example",
+        "value": "BlazePose"
+      }
+    ],
+    "sources": [
+      "blazepose",
+      "model-card",
+      "monocular-squat"
+    ],
+    "related": [
+      "markerless-motion-capture",
+      "two-dimensional-video-analysis"
+    ],
+    "sections": [
+      {
+        "heading": "What the model returns",
+        "paragraphs": [
+          "A pose estimator predicts locations such as the hip, knee and ankle in each image. Some models also report visibility and an estimate of depth. The landmark definitions, coordinate system, and meaning of any confidence output are set by the particular model."
+        ]
+      },
+      {
+        "heading": "From points to an angle",
+        "paragraphs": [
+          "Three visible points can define an angle in the image plane. If a person turns relative to the camera, the apparent angle may change even at the same joint position. A model estimating depth adds assumptions learned during development. Any angle calculated from it inherits those assumptions."
+        ]
+      },
+      {
+        "heading": "An inspection routine",
+        "paragraphs": [
+          "Read the model card and identify the intended people, framing and motions. Review the original video together with the overlay near peak movement. Check left and right identity, occlusion and abrupt jumps. For longitudinal use, preserve the model version and rerun validation when its outputs change."
+        ]
+      },
+      {
+        "heading": "A concrete example",
+        "paragraphs": [
+          "Google's BlazePose GHUM model card describes 33 estimated body landmarks. That count specifies a model output. It gives no error bound for a knee angle in a particular exercise. A comparison against an appropriate reference for that task supplies the missing evidence."
+        ]
+      }
+    ],
+    "athorix": true
+  },
+  {
+    "hub": "technology",
+    "slug": "force-plates",
+    "title": "Force Plates in Sport",
+    "summary": "Understand what the platform measures, how a jump trace is divided into phases and why force, impulse and power use different units.",
+    "category": "sensors",
+    "kind": "Technology guide",
+    "facts": [
+      {
+        "label": "Signal",
+        "value": "Ground reaction force"
+      },
+      {
+        "label": "Unit",
+        "value": "Newtons"
+      },
+      {
+        "label": "Typical task",
+        "value": "Countermovement jump"
+      }
+    ],
+    "sources": [
+      "jump-force",
+      "dual-plate"
+    ],
+    "related": [
+      "impulse-and-momentum",
+      "jump-height-measurement",
+      "limits-of-agreement"
+    ],
+    "sections": [
+      {
+        "heading": "What is measured",
+        "paragraphs": [
+          "A force plate records the force transmitted between the participant and the supporting surface. A vertical trace includes the force supporting body weight. Platforms differ in which components and moments they measure. Confirm the available channels before planning a test."
+        ]
+      },
+      {
+        "heading": "Reading a countermovement jump",
+        "paragraphs": [
+          "A quiet standing period gives a body-weight reference. During the dip and push-off, vertical force varies around that reference. After take-off the feet leave the plate and the measured contact force falls away. Touchdown starts another contact phase. Thresholds used to detect those events affect reported times."
+        ]
+      },
+      {
+        "heading": "From one plate to two",
+        "paragraphs": [
+          "One plate under both feet gives a combined signal. Placing one foot on each of two synchronised plates allows separate left and right force histories, provided neither foot bridges the gap. The sum describes total support force. Document whether a reported peak came from each limb's own peak instant or from one shared moment."
+        ]
+      },
+      {
+        "heading": "What a report should say",
+        "paragraphs": [
+          "Include units, sampling rate, filtering, body-weight estimation and event thresholds. State the algorithm for derived values such as jump height. This information matters when two devices export a column with the same name."
+        ]
+      }
+    ]
+  },
+  {
+    "hub": "technology",
+    "slug": "two-dimensional-video-analysis",
+    "title": "Two-Dimensional Video Analysis",
+    "summary": "Choose a camera view, identify the event and understand how projection changes the joint angles seen in a movement recording.",
+    "category": "video-analysis",
+    "kind": "Technology guide",
+    "facts": [
+      {
+        "label": "Input",
+        "value": "A fixed camera view"
+      },
+      {
+        "label": "Output",
+        "value": "Projected positions or angles"
+      },
+      {
+        "label": "Key constraint",
+        "value": "Out-of-plane movement"
+      }
+    ],
+    "sources": [
+      "camera-direction",
+      "monocular-squat"
+    ],
+    "related": [
+      "single-leg-squat-test",
+      "dynamic-knee-valgus",
+      "pose-estimation"
+    ],
+    "sections": [
+      {
+        "heading": "Choose the view for the question",
+        "paragraphs": [
+          "For observing squat depth and trunk inclination, a side view can expose the feature of interest. A front view can show a knee moving inward relative to the foot. Position the camera square to the intended plane and record its height and distance so the view can be reproduced."
+        ]
+      },
+      {
+        "heading": "Choose the event before measuring",
+        "paragraphs": [
+          "If comparing two repetitions, identify the same event in both, such as the frame of maximal knee flexion. Name the landmarks defining each segment. An angle formed by lines from hip to knee and knee to ankle is an image-plane construction. The definition and viewing side should accompany the result."
+        ]
+      },
+      {
+        "heading": "A common interpretation error",
+        "paragraphs": [
+          "A participant who turns toward the camera moves anatomical landmarks relative to the image plane. The projected angle can change even when the underlying joint motion changes little. In an adolescent single-leg squat study, two image-based approaches agreed more closely with each other for frontal knee angles than with the three-dimensional reference."
+        ]
+      },
+      {
+        "heading": "Keep the video auditable",
+        "paragraphs": [
+          "Record actual frame rate, camera orientation and footage boundaries. Store the measurement frame and landmark placement together. If an event is hidden on the chosen view, mark it unobservable and select a different view for future captures."
+        ]
+      }
+    ]
+  },
+  {
+    "hub": "performance",
+    "slug": "session-rpe",
+    "title": "Session RPE and Training Load",
+    "summary": "Combine session duration with a rating of overall effort, then interpret the number alongside the work the athlete actually completed.",
+    "category": "training-load",
+    "kind": "Field guide",
+    "facts": [
+      {
+        "label": "Input",
+        "value": "Session duration × RPE"
+      },
+      {
+        "label": "Output",
+        "value": "Arbitrary units"
+      },
+      {
+        "label": "Perspective",
+        "value": "Athlete's perceived effort"
+      }
+    ],
+    "sources": [
+      "foster"
+    ],
+    "related": [
+      "familiarisation-in-testing",
+      "test-retest-reliability"
+    ],
+    "sections": [
+      {
+        "heading": "How to collect a rating",
+        "paragraphs": [
+          "Use a consistent perceived-exertion scale and explain its anchors to each athlete. Ask for the difficulty of the entire session. Foster and colleagues asked for the session rating about 30 minutes after completion to reduce the influence of the final interval."
+        ]
+      },
+      {
+        "heading": "A worked session",
+        "paragraphs": [
+          "For a 45-minute training session given a 6 on a ten-point scale, the session load is 45 × 6 = 270 arbitrary units. Log the rating and duration separately alongside the calculated number. Define whether the recorded duration includes warm-up, rest and cool-down and keep the definition consistent."
+        ]
+      },
+      {
+        "heading": "What equal loads can hide",
+        "paragraphs": [
+          "A session of 60 minutes at 3 and one of 30 minutes at 6 both yield 180 units. The demands may be quite different. Include the session type, main exercises and relevant external work such as distance. A single session load cannot identify readiness or set a safe upper limit for the next workout."
+        ]
+      }
+    ]
+  },
+  {
+    "hub": "performance",
+    "slug": "jump-height-measurement",
+    "title": "How Jump Height Is Measured",
+    "summary": "Compare flight-time and take-off-velocity methods and find out why two devices can report different heights for the same jump.",
+    "category": "jump-performance",
+    "kind": "Field guide",
+    "facts": [
+      {
+        "label": "Outcome",
+        "value": "Vertical rise"
+      },
+      {
+        "label": "Common units",
+        "value": "cm or m"
+      },
+      {
+        "label": "Inputs",
+        "value": "Flight time or take-off speed"
+      }
+    ],
+    "sources": [
+      "jump-force",
+      "jump-comparison"
+    ],
+    "related": [
+      "force-plates",
+      "impulse-and-momentum",
+      "standing-long-jump-test"
+    ],
+    "sections": [
+      {
+        "heading": "Define the height",
+        "paragraphs": [
+          "A common definition is the rise of the centre of mass from take-off to the highest point in flight. This excludes any rise between quiet standing and take-off. A reach test that measures the difference between standing and jumping fingertip height has its own definition."
+        ]
+      },
+      {
+        "heading": "Method 1 · Flight time",
+        "paragraphs": [
+          "If take-off and initial landing occur at the same centre-of-mass height, airborne time t gives h = g × t² ÷ 8. For t = 0.50 seconds with g = 9.81 m/s², the estimate is about 0.31 m. A different body position at first contact can alter flight time and bias that estimate."
+        ]
+      },
+      {
+        "heading": "Method 2 · Take-off velocity",
+        "paragraphs": [
+          "From take-off vertical velocity v, the ballistic rise is h = v² ÷ (2 × g). A force platform can estimate v by integrating net vertical force over time and dividing by mass. Its result depends on the starting velocity, body-weight estimate and detection of take-off."
+        ]
+      },
+      {
+        "heading": "Retesting an athlete",
+        "paragraphs": [
+          "Use the same method, device, arm instructions and event rules. If switching equipment, collect simultaneous measurements across a useful performance range. Compare the paired differences before joining the old and new results into one trend."
+        ]
+      }
+    ]
+  },
+  {
+    "hub": "performance",
+    "slug": "familiarisation-in-testing",
+    "title": "Familiarisation Before Performance Testing",
+    "summary": "Give participants a chance to learn the task and decide in advance which attempts count toward the recorded baseline.",
+    "category": "test-design",
+    "kind": "Field guide",
+    "facts": [
+      {
+        "label": "Purpose",
+        "value": "Reduce task-learning effects"
+      },
+      {
+        "label": "Record",
+        "value": "Practice and scored trials"
+      },
+      {
+        "label": "Applies to",
+        "value": "Repeated performance tests"
+      }
+    ],
+    "sources": [
+      "familiarisation",
+      "star"
+    ],
+    "related": [
+      "standing-long-jump-test",
+      "star-excursion-balance-test",
+      "test-retest-reliability"
+    ],
+    "sections": [
+      {
+        "heading": "Why the first attempt can be different",
+        "paragraphs": [
+          "A participant can change how they pace a movement, use their arms or balance at the endpoint after hearing the instructions once. That learning can affect the first recorded score. It is especially relevant when the person is new to the test or its equipment."
+        ]
+      },
+      {
+        "heading": "Build practice into the protocol",
+        "paragraphs": [
+          "Explain and demonstrate the task using the same cues for everyone. Provide the number of practice trials specified by the protocol and a defined recovery period before scoring. Mark practice trials separately. Follow the same sequence on retest, including the opportunity to ask about the instructions."
+        ]
+      },
+      {
+        "heading": "How many practice trials?",
+        "paragraphs": [
+          "There is no single count for every task. Gribble and colleagues used four practice trials in each direction for their modified Star Excursion Balance Test. Research on vertical jumps and sprinting has tested familiarisation in its own participant group. Use evidence matching the task and the people being assessed."
+        ]
+      },
+      {
+        "heading": "Detect a moving baseline",
+        "paragraphs": [
+          "Keep individual attempts in order. A steady gain over the first few attempts may warrant checking task understanding or familiarisation. A progressive decline can point to a recovery or fatigue question. The sequence gives context that the best score alone removes."
+        ]
+      }
+    ]
+  },
+  {
+    "hub": "research",
+    "slug": "limits-of-agreement",
+    "title": "How to Read Limits of Agreement",
+    "summary": "Read a Bland–Altman comparison and decide whether two instruments agree closely enough for the decision you need to make.",
+    "category": "measurement-methods",
+    "kind": "Research guide",
+    "facts": [
+      {
+        "label": "Compare",
+        "value": "Two methods on the same cases"
+      },
+      {
+        "label": "Horizontal axis",
+        "value": "Mean of each pair"
+      },
+      {
+        "label": "Vertical axis",
+        "value": "Difference within each pair"
+      }
+    ],
+    "sources": [
+      "bland",
+      "bland-repeated"
+    ],
+    "related": [
+      "test-retest-reliability",
+      "force-plates",
+      "opencap-validation"
+    ],
+    "sections": [
+      {
+        "heading": "Start with paired measurements",
+        "paragraphs": [
+          "Suppose two devices measure each of the same jumps. Plot the mean of the two readings on the horizontal axis and their difference on the vertical axis. Keep the subtraction order fixed. If every result from device B is 3 cm higher than device A, the correlation could be perfect while the devices disagree systematically."
+        ]
+      },
+      {
+        "heading": "Bias and spread",
+        "paragraphs": [
+          "The mean difference estimates the average offset. Under standard assumptions, approximate 95% limits of agreement are the mean difference plus and minus 1.96 standard deviations of the paired differences. If the mean offset is 1 cm and the standard deviation is 2 cm, the illustrative limits are about −2.9 to +4.9 cm."
+        ]
+      },
+      {
+        "heading": "Decide whether the spread matters",
+        "paragraphs": [
+          "Choose an acceptable difference based on the intended use. Read the plot for trends and widening scatter. Limits describe expected disagreement for individual pairs under similar conditions. Confidence intervals around the limits describe uncertainty in those estimates. Repeated measures from one athlete require an analysis that accounts for clustering."
+        ]
+      }
+    ]
+  },
+  {
+    "hub": "research",
+    "slug": "test-retest-reliability",
+    "title": "Test–Retest Reliability",
+    "summary": "Distinguish repeatability in original units from a statistic that ranks participants. Use both when deciding whether a score has changed.",
+    "category": "measurement-methods",
+    "kind": "Research guide",
+    "facts": [
+      {
+        "label": "Comparison",
+        "value": "Repeated measurement"
+      },
+      {
+        "label": "Absolute error",
+        "value": "Reported in test units"
+      },
+      {
+        "label": "Relative reliability",
+        "value": "Often reported as ICC"
+      }
+    ],
+    "sources": [
+      "hopkins",
+      "lunge",
+      "star"
+    ],
+    "related": [
+      "limits-of-agreement",
+      "familiarisation-in-testing",
+      "knee-to-wall-test"
+    ],
+    "sections": [
+      {
+        "heading": "What is being repeated?",
+        "paragraphs": [
+          "A reliability study repeats a defined measurement in people expected to remain reasonably stable. A repeat five minutes later with the same examiner answers a different question from a repeat next week with a different examiner. Match the interval, equipment and rater arrangement to the decision you need to make."
+        ]
+      },
+      {
+        "heading": "Look for both ranking and error",
+        "paragraphs": [
+          "An intraclass correlation coefficient can show how well a test distinguishes individuals relative to variation in its sample. Within-person error in centimetres, seconds or degrees indicates the practical size of repeat fluctuations. A group with a wide spread in performance can have a high coefficient despite appreciable individual error."
+        ]
+      },
+      {
+        "heading": "An example from a test report",
+        "paragraphs": [
+          "If lunge distance changes from 8.0 to 8.4 cm, the observed difference is 0.4 cm. To interpret it, look for repeatability estimates from the same lunge method and a comparable population. If the measurement conditions differ, record the two results and the protocol change before drawing conclusions."
+        ]
+      },
+      {
+        "heading": "Three details to extract",
+        "paragraphs": [
+          "Identify the retest interval, the rule used to turn repeated attempts into one result and whether the examiner knew the original value. A best-of-three score and a first-attempt score can have different reliability even when the task name is identical."
+        ]
+      }
+    ]
+  },
+  {
+    "hub": "research",
+    "slug": "opencap-validation",
+    "title": "What the OpenCap Validation Study Measured",
+    "summary": "Read the original two-smartphone comparison alongside its sample, tasks and units of error to understand where the results apply.",
+    "category": "study-briefs",
+    "kind": "Study brief",
+    "facts": [
+      {
+        "label": "Paper",
+        "value": "Uhlrich et al., 2023"
+      },
+      {
+        "label": "Reference",
+        "value": "Laboratory motion capture and force plates"
+      },
+      {
+        "label": "Sample",
+        "value": "10 in the validation cohort"
+      }
+    ],
+    "sources": [
+      "opencap",
+      "bland"
+    ],
+    "related": [
+      "markerless-motion-capture",
+      "force-plates",
+      "limits-of-agreement"
+    ],
+    "sections": [
+      {
+        "heading": "The research question",
+        "paragraphs": [
+          "Could a calibrated pair of smartphones, linked to pose estimation and a biomechanical model, estimate motion and forces during selected tasks? Uhlrich and colleagues collected laboratory reference data while ten healthy participants walked, squatted, rose from a chair and performed drop jumps."
+        ]
+      },
+      {
+        "heading": "Which results were compared?",
+        "paragraphs": [
+          "The team compared model-based joint angles, ground reaction forces and joint moments against their laboratory counterparts. The reported overall mean absolute error for joint angles was 4.5 degrees. Mean absolute error removes the sign, so it describes the average size of a discrepancy across the analysed data."
+        ]
+      },
+      {
+        "heading": "How to apply the result",
+        "paragraphs": [
+          "A mean across movements and joints can conceal larger differences for a specific variable. Look up the movement, phase and angle of interest in the paper's tables and supplements. The published error applies to the evaluated setup and processing pipeline. A single-camera app, a different pose model or a new clinical population requires its own evidence."
+        ]
+      },
+      {
+        "heading": "A practical reading question",
+        "paragraphs": [
+          "If your intended use involves detecting a small change within one athlete across sessions, the laboratory comparison answers only part of the question. You also need repeat measurements under the conditions in which the athlete will actually be tested."
+        ]
+      }
+    ]
+  }
+]

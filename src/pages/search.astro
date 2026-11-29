@@ -1,0 +1,21 @@
+---
+import Layout from "../components/Layout.astro";
+import Directory from "../components/Directory.astro";
+---
+
+<Layout
+  title="Search the Library"
+  description="Find protocols, exercises, calculators and source-backed explanations across Sportnovation."
+  noindex
+  crumbs={[{ name: "Search", url: "/search/" }]}
+>
+  <div class="wrap inner">
+    <div class="eyebrow">
+      <i></i> Library search
+    </div>
+    <h1>
+      Find a reference<span class="signal">.</span>
+    </h1>
+    <Directory mode="search" />
+  </div>
+</Layout>

@@ -1,0 +1,177 @@
+---
+import Layout from "../../components/Layout.astro";
+import EntryList from "../../components/EntryList.astro";
+import Calculator from "../../components/Calculator.astro";
+import Icon from "../../components/Icon.astro";
+import {
+  entries,
+  hubOf,
+  bySlug,
+  urlOf,
+  sources,
+  athorixUrl,
+  categories,
+  origin,
+} from "../../lib/catalog";
+import MeasurementProfile from "../../components/MeasurementProfile.astro";
+import { topicsFor } from "../../lib/entities";
+import type { Entry } from "../../lib/catalog";
+export const getStaticPaths = () =>
+  entries.map((entry) => ({ params: { hub: entry.hub, slug: entry.slug }, props: { entry } }));
+const { entry } = Astro.props;
+const hub = hubOf(entry.hub);
+const topics = topicsFor(entry.slug).map((t) => ({
+  ...t,
+  guideEntry: t.guide && t.guide !== entry.slug ? bySlug.get(t.guide) : undefined,
+}));
+const calculator = entry.hub === "tools";
+const related = entry.related.map((id) => bySlug.get(id)).filter((e): e is Entry => Boolean(e));
+const backlinks = entries.filter(
+  (e) => e.related.includes(entry.slug) && !entry.related.includes(e.slug),
+);
+const more = [...related, ...backlinks].slice(0, 5);
+const testCategory =
+  hub.slug === "testing" ? categories.find((c) => c.slug === entry.category) : undefined;
+const crumbs = [
+  { name: hub.name, url: `/${hub.slug}/` },
+  ...(testCategory
+    ? [{ name: testCategory.name, url: `/testing/category/${testCategory.slug}/` }]
+    : []),
+  { name: entry.title, url: urlOf(entry) },
+];
+const schema = calculator
+  ? {
+      applicationCategory: "SportsApplication",
+      operatingSystem: "Any",
+      browserRequirements: "JavaScript",
+      isAccessibleForFree: true,
+    }
+  : {
+      headline: entry.title,
+      author: { "@id": `${origin}/#publisher` },
+      publisher: { "@id": `${origin}/#publisher` },
+      citation: entry.sources.map((id) => sources[id].url),
+    };
+const sectionId = (i: number) => `section-${i + 1}`;
+---
+
+<Layout
+  title={entry.title}
+  description={entry.summary}
+  type={calculator ? "WebApplication" : "Article"}
+  crumbs={crumbs}
+  schema={{
+    ...schema,
+    about: topics.map((t) => ({ "@type": "DefinedTerm", name: t.name })),
+    ...(entry.review
+      ? {
+          reviewedBy: { "@type": "Person", name: entry.review.name, url: entry.review.profile },
+          lastReviewed: entry.review.date,
+        }
+      : {}),
+  }}
+>
+  <article class="wrap article">
+    <header class="article-head">
+      <div class="eyebrow">
+        <Icon name={hub.icon} /> {hub.short} <b>/</b> {entry.kind}
+      </div>
+      <h1 class="title-mark">{entry.title}</h1>
+      <p class="lead">{entry.summary}</p>
+      <div class="byline">
+        <a href="/about/">Sportnovation</a>
+        <span aria-hidden="true">·</span>
+        <a href="/editorial-policy/">Editorial process</a>
+        {entry.review && (
+          <span>
+            Reviewed by <a href={entry.review.profile}>{entry.review.name}</a> ·{" "}
+            {entry.review.expertise} · <time datetime={entry.review.date}>{entry.review.date}</time>
+          </span>
+        )}
+      </div>
+    </header>
+    <div class="reading-grid">
+      <div class="reading-body">
+        <MeasurementProfile entry={entry} />
+        {calculator && <Calculator slug={entry.slug} />}
+        {entry.sections.map((s, i) => (
+          <section id={sectionId(i)}>
+            <h2>{s.heading}</h2>
+            {s.paragraphs.map((p) => (
+              <p>{p}</p>
+            ))}
+            {s.steps && (
+              <ol class="protocol">
+                {s.steps.map((step) => (
+                  <li>{step}</li>
+                ))}
+              </ol>
+            )}
+          </section>
+        ))}
+        <section id="sources">
+          <h2>Sources</h2>
+          <ol class="source-list">
+            {entry.sources.map((id) => (
+              <li>
+                <a href={sources[id].url}>{sources[id].title}</a>
+                <small>{sources[id].detail}</small>
+              </li>
+            ))}
+          </ol>
+        </section>
+        {entry.athorix && (
+          <aside class="athorix-box">
+            <div class="eyebrow">
+              <i></i> Project connection
+            </div>
+            <h3>Movement screening with Athorix</h3>
+            <p>
+              Athorix, the project behind this library, describes a guided seven-movement screen
+              using a smartphone camera. Its protocol and digital report are outlined on the product
+              site.
+            </p>
+            <a
+              data-athorix="article"
+              data-kind={entry.kind}
+              href={athorixUrl(urlOf(entry), "article")}
+            >
+              Explore the Athorix protocol <Icon name="external" size={14} />
+            </a>
+          </aside>
+        )}
+      </div>
+      <aside class="contents">
+        <nav aria-label="On this page">
+          <div class="eyebrow">
+            <i></i> On this page
+          </div>
+          {calculator && <a href="#calc-title">Calculator</a>}
+          {entry.sections.map((s, i) => (
+            <a href={`#${sectionId(i)}`}>{s.heading}</a>
+          ))}
+          <a href="#sources">Sources</a>
+          {more.length > 0 && <a href="#related">Related reading</a>}
+        </nav>
+        {topics.length > 0 && (
+          <div class="topic-list">
+            <h2>Topics</h2>
+            <ul>
+              {topics.map((t) => (
+                <li>{t.guideEntry ? <a href={urlOf(t.guideEntry)}>{t.name}</a> : t.name}</li>
+              ))}
+            </ul>
+          </div>
+        )}
+      </aside>
+    </div>
+    {more.length > 0 && (
+      <section id="related" class="related">
+        <div class="subhead">
+          <h2>Related reading</h2>
+        </div>
+        <EntryList items={more} />
+      </section>
+    )}
+  </article>
+</Layout>

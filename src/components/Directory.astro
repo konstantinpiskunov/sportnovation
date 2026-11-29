@@ -1,0 +1,111 @@
+---
+import { entries, liveHubs, hubOf } from "../lib/catalog";
+import EntryList from "./EntryList.astro";
+import Icon from "./Icon.astro";
+interface Props {
+  mode: "search" | "library";
+}
+const { mode } = Astro.props;
+const index = entries.map((e) => ({
+  slug: e.slug,
+  text: [
+    e.title,
+    e.summary,
+    e.kind,
+    e.category,
+    hubOf(e.hub).name,
+    ...e.sections.flatMap((s) => [s.heading, ...s.paragraphs, ...(s.steps || [])]),
+  ]
+    .join(" ")
+    .toLowerCase(),
+}));
+---
+
+<div hidden class="directory-controls" data-mode={mode}>
+  <div class="field-search">
+    <label for="search-input">Search the library</label>
+    <div>
+      <Icon name="search" />
+      <input
+        id="search-input"
+        type="search"
+        placeholder="Search tests, topics and tools…"
+        autocomplete="off"
+        spellcheck="false"
+      />
+    </div>
+  </div>
+  <div class="field-select">
+    <label for="hub-filter">Discipline</label>
+    <select id="hub-filter">
+      <option value="">All disciplines</option>
+      {liveHubs.map((h) => (
+        <option value={h.slug}>{h.name}</option>
+      ))}
+    </select>
+  </div>
+</div>
+<noscript>
+  <p>Browse the complete list below, or use your browser’s Find command.</p>
+</noscript>
+<p class="result-count" id="result-count" role="status">
+  {entries.length} entries
+</p>
+<EntryList items={[...entries].sort((a, b) => a.title.localeCompare(b.title, "en"))} searchable />
+<p id="empty-results" hidden>
+  No entries match this search.{" "}
+  <button class="text-button" type="button" id="clear-search">
+    Clear filters
+  </button>
+</p>
+<script
+  is:inline
+  type="application/json"
+  id="library-data"
+  set:html={JSON.stringify(index).replace(/</g, "\\u003c")}
+></script>
+<script>
+  const input = document.querySelector<HTMLInputElement>("#search-input");
+  const filter = document.querySelector<HTMLSelectElement>("#hub-filter");
+  const count = document.querySelector("#result-count");
+  const empty = document.querySelector<HTMLElement>("#empty-results");
+  const data = JSON.parse(document.querySelector("#library-data")?.textContent || "[]") as {
+    slug: string;
+    text: string;
+  }[];
+  const texts = new Map(data.map((d) => [d.slug, d.text]));
+  const normalize = (v: string) =>
+    v
+      .toLowerCase()
+      .replace(/[^\p{L}\p{N}]+/gu, " ")
+      .trim();
+  const rows = Array.from(document.querySelectorAll<HTMLElement>("[data-result]")).map((row) => ({
+    row,
+    text: normalize(texts.get(row.dataset.result || "") || ""),
+  }));
+  document.querySelector<HTMLElement>(".directory-controls")?.removeAttribute("hidden");
+  function update() {
+    const words = normalize(input?.value || "")
+      .split(/\s+/)
+      .filter(Boolean);
+    let n = 0;
+    for (const { row, text } of rows) {
+      const match =
+        (!filter?.value || filter.value === row.dataset.hub) &&
+        words.every((w) => text.includes(w));
+      row.hidden = !match;
+      if (match) n++;
+    }
+    if (count) count.textContent = `${n} ${n === 1 ? "entry" : "entries"}`;
+    if (empty) empty.hidden = n !== 0;
+  }
+  input?.addEventListener("input", update);
+  filter?.addEventListener("change", update);
+  document.querySelector("#clear-search")?.addEventListener("click", () => {
+    if (input) input.value = "";
+    if (filter) filter.value = "";
+    update();
+    input?.focus();
+  });
+  if (document.querySelector('[data-mode="search"]')) input?.focus({ preventScroll: true });
+</script>

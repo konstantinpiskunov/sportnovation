@@ -1,0 +1,67 @@
+---
+import type { Entry } from "../lib/catalog";
+import { sources } from "../lib/catalog";
+interface Props {
+  entry: Entry;
+}
+const { entry } = Astro.props;
+const labels: Record<string, string> = {
+  testing: "Protocol overview",
+  exercises: "Exercise setup",
+  technology: "Measurement profile",
+  research: "Study notes",
+  tools: "Calculator inputs",
+};
+---
+
+{entry.facts.length > 0 && (
+  <div class="profile">
+    {labels[entry.hub] && <h2 class="profile-label">{labels[entry.hub]}</h2>}
+    {entry.hub === "technology" || entry.hub === "research" ? (
+      <table class="profile-table">
+        <tbody>
+          {entry.facts.map((f) => (
+            <tr>
+              <th scope="row">{f.label}</th>
+              <td>{f.value}</td>
+            </tr>
+          ))}
+        </tbody>
+      </table>
+    ) : (
+      <dl class="fact-strip">
+        {entry.facts.map((f) => (
+          <div>
+            <dt>{f.label}</dt>
+            <dd>{f.value}</dd>
+          </div>
+        ))}
+      </dl>
+    )}
+  </div>
+)}
+{entry.norms?.map((n) => (
+  <section>
+    <h2>Reference data</h2>
+    <p>
+      {n.population} · {n.sampleSize} participants · {n.protocol}
+    </p>
+    <table class="profile-table">
+      <thead>
+        <tr>
+          <th scope="col">Statistic</th>
+          <th scope="col">Value ({n.unit})</th>
+        </tr>
+      </thead>
+      <tbody>
+        {n.values.map((v) => (
+          <tr>
+            <th scope="row">{v.label}</th>
+            <td>{v.value}</td>
+          </tr>
+        ))}
+      </tbody>
+    </table>
+    <a href={sources[n.source].url}>{sources[n.source].title}</a>
+  </section>
+))}

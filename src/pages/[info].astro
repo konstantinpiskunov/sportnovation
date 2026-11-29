@@ -1,0 +1,160 @@
+---
+import Layout from "../components/Layout.astro";
+import { editorialPages, athorixUrl } from "../lib/catalog";
+export const getStaticPaths = () =>
+  editorialPages.map((page) => ({ params: { info: page.slug }, props: { page } }));
+const { page } = Astro.props;
+const path = Astro.url.pathname;
+---
+
+<Layout
+  title={page.title}
+  description={page.summary}
+  crumbs={[{ name: page.title, url: path }]}
+  type={page.slug === "about" ? "AboutPage" : page.slug === "contact" ? "ContactPage" : "WebPage"}
+>
+  <article class="wrap inner info">
+    <div class="eyebrow">
+      <i></i> Sportnovation
+    </div>
+    <h1 class="title-mark">{page.title}</h1>
+    <div class="prose">
+      {page.slug === "about" && (
+        <>
+          <p class="lead">
+            A reference library for people who measure, coach and study human movement.
+          </p>
+          <h2>Inside the library</h2>
+          <p>
+            A test protocol starts with the task and equipment. A biomechanics guide starts with the
+            movement it describes. Calculators keep the inputs, formula and worked example together
+            so you can reproduce a result. The subject index connects these different views of the
+            same question.
+          </p>
+          <p>
+            <a href="/library/">Browse the movement science library</a>
+          </p>
+          <h2>Our relationship with Athorix</h2>
+          <p>
+            Sportnovation is an educational project from the team behind Athorix. The product uses a
+            smartphone camera to guide a standardized movement screen. Where that workflow is
+            relevant, the library identifies the relationship and links to the product’s own
+            description.
+          </p>
+          <p>
+            <a data-athorix="about" href={athorixUrl(path, "about")}>
+              Read about the Athorix protocol
+            </a>
+          </p>
+          <h2>Who prepares the entries</h2>
+          <p>
+            The launch edition was prepared with AI assistance using publicly accessible studies and
+            professional protocols. Sportnovation is the organizational byline. Individual citations
+            and the scope of any expert review are described in the{" "}
+            <a href="/editorial-policy/">editorial policy</a>.
+          </p>
+        </>
+      )}
+      {page.slug === "editorial-policy" && (
+        <>
+          <p class="lead">
+            An entry should make it possible to trace a measurement back to its method and a claim
+            back to its source.
+          </p>
+          <h2>Source selection</h2>
+          <p>
+            Protocols prioritize the primary study that tested the method or the professional
+            organization that issued the instructions. Each entry identifies its sources and the
+            part of the task they inform. Product descriptions use the manufacturer’s own page and
+            are identified as such.
+          </p>
+          <h2>Interpreting movement</h2>
+          <p>
+            Test position, population, equipment and scoring affect the meaning of a result. When a
+            source studied one group, its findings remain tied to that group. The library does not
+            assign universal risk thresholds or diagnostic labels from a single test.
+          </p>
+          <h2>Authorship and expert review</h2>
+          <p>
+            The launch edition uses an organizational byline and AI-assisted drafting. External
+            expert review is pending for these entries. A completed review will identify the
+            reviewer, their relevant expertise, the date and the version they reviewed.
+          </p>
+          <h2>Corrections</h2>
+          <p>
+            Send the entry URL, the passage in question and a supporting source through our{" "}
+            <a href="/contact/">contact page</a>. Substantive changes should identify what changed
+            and when. A draft with unresolved evidence is withheld from the public index.
+          </p>
+          <h2>Product references and images</h2>
+          <p>
+            Links to Athorix disclose our relationship. Product materials document what the company
+            says its service does. The monochrome sports images are AI-generated editorial
+            illustrations. Landmark overlays illustrate anatomy and provide no measured angles or
+            athlete data.
+          </p>
+        </>
+      )}
+      {page.slug === "privacy" && (
+        <>
+          <p class="lead">
+            The library can be read without an account. Search and calculations run in your browser.
+          </p>
+          <h2>Search and calculator inputs</h2>
+          <p>
+            Typing in the library filters a local index. Calculator values are used in the current
+            page and are cleared on reload. The site does not send those inputs to a backend, save
+            them in browser storage or include them in the address bar.
+          </p>
+          <h2>Page requests</h2>
+          <p>
+            Loading a page requests its HTML, images, scripts and fonts from the site’s host. A host
+            receives the IP address and ordinary request headers needed to return a response. In the
+            local preview these requests go to the local server on your computer.
+          </p>
+          <h2>Analytics and cookies</h2>
+          <p>
+            This edition sets no tracking cookies and loads no third-party analytics scripts.
+            Selecting a product link can generate a local interaction event in the page. There is no
+            analytics collector attached.
+          </p>
+          <h2>Links and contact</h2>
+          <p>
+            Links to Athorix include referral labels identifying the referring page and placement.
+            The destination receives a request when you follow a link. If you submit a message
+            through the Athorix contact form, its site handles that submission. Questions about this
+            library can be sent through the <a href="/contact/">contact page</a>.
+          </p>
+        </>
+      )}
+      {page.slug === "contact" && (
+        <>
+          <p class="lead">
+            For source questions, corrections and project enquiries, use the Athorix team’s contact
+            form.
+          </p>
+          <h2>Send a correction</h2>
+          <p>
+            Include “Sportnovation” in the message, paste the library entry URL and quote the
+            passage you are referring to. For a protocol or numerical correction, include the study,
+            DOI or official guidance that supports it.
+          </p>
+          <p>
+            <a
+              class="button primary"
+              data-athorix="contact"
+              href={athorixUrl(path, "contact", "contact-form")}
+            >
+              Open the contact form
+            </a>
+          </p>
+          <h2>What to include</h2>
+          <p>
+            A short description and a source link are enough for an editorial enquiry. Keep personal
+            health records, identifying athlete information and private videos out of the message.
+          </p>
+        </>
+      )}
+    </div>
+  </article>
+</Layout>

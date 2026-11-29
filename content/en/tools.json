@@ -1,0 +1,96 @@
+[
+  {
+    "slug": "asymmetry-calculator",
+    "hub": "tools",
+    "title": "Interlimb Asymmetry Calculator",
+    "kind": "Calculator",
+    "category": "Side-to-side comparison",
+    "summary": "Compare left and right measurements using the larger value as the reference. Keep the direction of the difference alongside its magnitude.",
+    "facts": [
+      {
+        "label": "Input",
+        "value": "Two measurements in the same unit"
+      },
+      {
+        "label": "Output",
+        "value": "Difference (%) and larger side"
+      }
+    ],
+    "sections": [
+      {
+        "heading": "Which measurements to enter",
+        "paragraphs": [
+          "Use a positive-scale measurement from the same unilateral task on each side, such as jump height in centimetres. Match the equipment, number of attempts and scoring rule. If you use the best of three attempts on the left, use the best of three on the right.",
+          "The calculation accepts zero on one side. Two zeros leave the denominator undefined. Signed angles or measurements that cross zero need a different comparison."
+        ]
+      },
+      {
+        "heading": "Formula and worked example",
+        "paragraphs": [
+          "Difference (%) = 100 × |left − right| ÷ max(left, right). For 40 cm on the left and 36 cm on the right, the difference is 4 cm, or 10% of the larger measurement. Switching sides gives the same percentage and reverses the side label."
+        ]
+      },
+      {
+        "heading": "Reading the result",
+        "paragraphs": [
+          "Keep both original values and the test date. The higher value can switch sides between tasks or sessions. A difference in timed tasks also has a different meaning from a difference in jump height. This calculator labels the larger side without calling it the better side.",
+          "Bishop and colleagues examined repeated unilateral tests and reported that the consistency of asymmetry direction depended on the metric. A single percentage supplies neither a diagnosis nor a universal injury-risk threshold."
+        ]
+      }
+    ],
+    "sources": [
+      "tool-bishop"
+    ],
+    "related": [
+      "movement-asymmetry",
+      "single-leg-squat-test"
+    ],
+    "athorix": true
+  },
+  {
+    "slug": "normalized-reach-calculator",
+    "hub": "tools",
+    "title": "Normalized Reach Calculator",
+    "kind": "Calculator",
+    "category": "Dynamic balance",
+    "summary": "Express a single reach distance as a percentage of stance-limb length for a recorded balance test.",
+    "facts": [
+      {
+        "label": "Input",
+        "value": "Reach and limb length in the same unit"
+      },
+      {
+        "label": "Output",
+        "value": "Reach as % of limb length"
+      }
+    ],
+    "sections": [
+      {
+        "heading": "Collect the two measurements",
+        "paragraphs": [
+          "Choose one stance side and one reach direction. Record the valid reach distance using the scoring rule in your test protocol. Enter the length of that stance limb, using the same units as the reach. Record your landmarks so another assessor can repeat the length measurement."
+        ]
+      },
+      {
+        "heading": "Formula and worked example",
+        "paragraphs": [
+          "Normalized reach (%) = 100 × reach distance ÷ stance-limb length. A reach of 72 cm with a limb length of 90 cm produces 80%. A reach longer than the measured limb can produce a value above 100%."
+        ]
+      },
+      {
+        "heading": "Comparing scores",
+        "paragraphs": [
+          "Compare the same direction, side, footwear and test setup. A taped floor grid and an instrumented sliding block create different task demands. Keep the protocol with your result.",
+          "This is a single-direction score. A three-direction composite requires three valid direction scores and its own calculation. Neither score here estimates an individual's injury probability."
+        ]
+      }
+    ],
+    "sources": [
+      "tool-plisky"
+    ],
+    "related": [
+      "star-excursion-balance-test",
+      "asymmetry-calculator"
+    ]
+  }
+]

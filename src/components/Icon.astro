@@ -1,0 +1,46 @@
+---
+interface Props {
+  name: string;
+  size?: number;
+  class?: string;
+}
+const { name, size = 20, class: css } = Astro.props;
+const paths: Record<string, string> = {
+  search: '<circle cx="10.8" cy="10.8" r="6.8"/><path d="m16 16 5 5"/>',
+  grid: '<rect x="3" y="3" width="7" height="7"/><rect x="14" y="3" width="7" height="7"/><rect x="3" y="14" width="7" height="7"/><rect x="14" y="14" width="7" height="7"/>',
+  list: '<path d="M8 5h13M8 12h13M8 19h13M3 5h1M3 12h1M3 19h1"/>',
+  chevron: '<path d="m6 9 6 6 6-6"/>',
+  menu: '<path d="M3 6h18M3 12h18M3 18h18"/>',
+  testing:
+    '<rect x="5" y="4" width="14" height="17" rx="1"/><path d="M9 2h6v4H9zM8 13h3l1.5-3 1 6 1.5-3h2"/>',
+  mechanics:
+    '<circle cx="6" cy="18" r="2.7"/><circle cx="12" cy="10" r="2.3"/><circle cx="19" cy="5" r="2.3"/><path d="m7.5 15.8 3.2-4M14 8.8l3.1-2.2M3 21h18"/>',
+  mobility: '<path d="M4 20h17M4 20 16 4M4 20v-9M8.5 14a8 8 0 0 1 4.5 6M15 6l1-2-3 1"/>',
+  technology:
+    '<rect x="6" y="6" width="12" height="12" rx="1"/><rect x="9" y="9" width="6" height="6"/><path d="M9 3v3m6-3v3m-6 12v3m6-3v3M3 9h3m-3 6h3m12-6h3m-3 6h3"/>',
+  exercise:
+    '<path d="M7 12h10M5 7H3v10h2m14-10h2v10h-2"/><rect x="5" y="5" width="3" height="14" rx=".5"/><rect x="16" y="5" width="3" height="14" rx=".5"/>',
+  performance: '<path d="M3 20h18M5 17v-4m5 4v-7m5 7V8m5 9V4M3 9l6-4 4 1 6-4"/>',
+  tools:
+    '<rect x="5" y="2" width="14" height="20" rx="1"/><path d="M8 6h8M8 11h2m4 0h2m-8 4h2m4 0h2m-8 4h2m4 0h2"/>',
+  research:
+    '<path d="M2 4c4-1 7 0 10 2 3-2 6-3 10-2v14c-4-1-7 0-10 2-3-2-6-3-10-2zM12 6v14M5 8l4 1m6 0 4-1"/>',
+  crosshair: '<circle cx="12" cy="12" r="6"/><path d="M12 2v6m0 8v6M2 12h6m8 0h6"/>',
+  book: '<path d="M4 4h7c2 0 3 1 3 3v14c-1-2-3-2-5-2H4zM14 7c1-2 2-3 6-3v15c-3 0-5 0-6 2"/>',
+  external: '<path d="M14 3h7v7m0-7L10 14M10 5H4v15h15v-6"/>',
+};
+---
+
+<svg
+  class={css}
+  width={size}
+  height={size}
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="1.65"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+  aria-hidden="true"
+  set:html={paths[name] || paths.book}
+/>

@@ -1,0 +1,98 @@
+---
+interface Props {
+  slug: string;
+}
+const { slug } = Astro.props;
+const methods = new Map([
+  ["asymmetry-calculator", "asymmetry"],
+  ["normalized-reach-calculator", "reach"],
+]);
+const method = methods.get(slug);
+if (!method) throw new Error(`Missing calculator method for ${slug}`);
+const asym = method === "asymmetry";
+---
+
+<section class="calc-panel" aria-labelledby="calc-title">
+  <div class="eyebrow">
+    <i></i> Interactive tool
+  </div>
+  <h2 id="calc-title">Enter your measurements</h2>
+  <p>Use the same unit for both values.</p>
+  <form hidden data-method={method} class="calculator">
+    <div class="calc-fields">
+      <label>
+        {asym ? "Left side" : "Reach distance"}
+        <input
+          name="first"
+          inputmode="decimal"
+          type="number"
+          step="any"
+          min="0"
+          required
+          placeholder={asym ? "e.g. 40" : "e.g. 72"}
+        />
+      </label>
+      <label>
+        {asym ? "Right side" : "Stance-limb length"}
+        <input
+          name="second"
+          inputmode="decimal"
+          type="number"
+          step="any"
+          min="0"
+          required
+          placeholder={asym ? "e.g. 36" : "e.g. 90"}
+        />
+      </label>
+    </div>
+    <button class="button primary" type="submit">
+      Calculate
+    </button>
+    <output aria-live="polite" class="calc-output"></output>
+  </form>
+  <noscript>
+    <p>Enable JavaScript to use this tool, or use the formula below.</p>
+  </noscript>
+</section>
+<script>
+  const form = document.querySelector<HTMLFormElement>(".calculator");
+  if (form) {
+    form.hidden = false;
+    const out = form.querySelector<HTMLOutputElement>("output");
+    const display = new Intl.NumberFormat("en", { maximumFractionDigits: 2 });
+    form.addEventListener("input", () => {
+      if (out) out.value = "";
+    });
+    form.addEventListener("submit", (event) => {
+      event.preventDefault();
+      if (!out || !form.reportValidity()) return;
+      const values = new FormData(form);
+      const left = Number(values.get("first"));
+      const right = Number(values.get("second"));
+      if (!Number.isFinite(left) || !Number.isFinite(right) || left < 0 || right < 0) {
+        out.value = "Enter two finite, non-negative measurements.";
+        return;
+      }
+      const asym = form.dataset.method === "asymmetry";
+      const denominator = asym ? Math.max(left, right) : right;
+      if (denominator === 0) {
+        out.value = asym
+          ? "At least one side must be greater than zero."
+          : "Stance-limb length must be greater than zero.";
+        return;
+      }
+      const percent = ((asym ? Math.abs(left - right) : left) / denominator) * 100;
+      if (!Number.isFinite(percent)) {
+        out.value = "These values exceed the calculator’s numeric range.";
+        return;
+      }
+      const direction =
+        left === right
+          ? "Both measurements are equal."
+          : `The ${left > right ? "left" : "right"} measurement is larger.`;
+      out.value = asym
+        ? `${display.format(percent)}% difference. ${direction}`
+        : `${display.format(percent)}% of stance-limb length.`;
+    });
+  }
+</script>

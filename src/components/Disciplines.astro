@@ -1,0 +1,20 @@
+---
+import { liveHubs, members } from "../lib/catalog";
+import Icon from "./Icon.astro";
+---
+
+<div class="discipline-grid">
+  {liveHubs.map((h) => (
+    <a class="discipline" href={`/${h.slug}/`}>
+      <span class="discipline-icon">
+        <Icon name={h.icon} size={27} />
+      </span>
+      <span>
+        <strong>{h.name}</strong>
+        <small>
+          {String(members(h.slug).length).padStart(2, "0")} {h.unit}
+        </small>
+      </span>
+    </a>
+  ))}
+</div>

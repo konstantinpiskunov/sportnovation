@@ -1,0 +1,776 @@
+{
+  "as_of": "2026-11-29",
+  "scope": "Public domain reports. Null indicates unavailable. 'website' reproduces Similarweb's device-unspecified wording. Top keywords are provider examples, not guaranteed rankings. Schema scope is one response, not a site-wide inventory.",
+  "competitors": [
+    {
+      "domain": "topendsports.com",
+      "inspection_date": "2026-11-29",
+      "representative_url": "https://www.topendsports.com/testing/tests/index.htm",
+      "schema_sample_url": "https://www.topendsports.com/testing/tests/sit-and-reach.htm",
+      "navigation_observed": "Testing index → fitness quality → individual protocol. The alphabetical list, norms and calculators offer other entry points.",
+      "commercial_model_observed": "Affiliate disclosure and store",
+      "editorial_decision": "Connect protocol versions, units and norm sources.",
+      "schema_sample": "raw sample unavailable",
+      "brief_hypothesis_monthly_visits": 453000,
+      "similarweb": {
+        "source": "https://www.similarweb.com/website/topendsports.com/",
+        "month": "October 2026",
+        "total_visits_estimate": 453000,
+        "organic_share_pct": 67.84,
+        "channel_scope": "website",
+        "top_channel": "Organic Search",
+        "top_channel_share_pct": 67.84,
+        "top_countries": [
+          "United States",
+          "Australia",
+          "United Kingdom"
+        ],
+        "reported_keyword_count": 11400,
+        "top_keyword_examples": [
+          "ballon d'or",
+          "ballon d'or winners",
+          "ballon dor",
+          "mr olympia winners",
+          "body fat calculator"
+        ]
+      },
+      "semrush": {
+        "source": "https://www.semrush.com/website/topendsports.com/overview/",
+        "month": null,
+        "total_visits_estimate": null,
+        "organic_search_traffic_estimate": null
+      },
+      "ranked_organic_pages_export": null,
+      "keyword_difficulty": null
+    },
+    {
+      "domain": "physio-pedia.com",
+      "inspection_date": "2026-11-29",
+      "representative_url": "https://www.physio-pedia.com/",
+      "schema_sample_url": "https://www.physio-pedia.com/",
+      "navigation_observed": "A named concept is the landing page. A page directory, language editions and courses sit alongside the encyclopedia.",
+      "commercial_model_observed": "Courses, member tools and donations",
+      "editorial_decision": "Use body region and assessment as separate discovery paths.",
+      "schema_sample": "raw sample unavailable",
+      "brief_hypothesis_monthly_visits": 1900000,
+      "similarweb": {
+        "source": "https://www.similarweb.com/website/physio-pedia.com/",
+        "month": "October 2026",
+        "total_visits_estimate": 1900000,
+        "organic_share_pct": 74.9,
+        "channel_scope": "website",
+        "top_channel": "Organic Search",
+        "top_channel_share_pct": 74.9,
+        "top_countries": [
+          "United States",
+          "Canada",
+          "Australia"
+        ],
+        "reported_keyword_count": 46600,
+        "top_keyword_examples": [
+          "physiopedia",
+          "nbas",
+          "prueba de andré thomas",
+          "romberg test",
+          "dsm 5 pdf"
+        ]
+      },
+      "semrush": {
+        "source": "https://www.semrush.com/website/physio-pedia.com/overview/",
+        "month": null,
+        "total_visits_estimate": null,
+        "organic_search_traffic_estimate": null
+      },
+      "ranked_organic_pages_export": null,
+      "keyword_difficulty": null
+    },
+    {
+      "domain": "strengthlevel.com",
+      "inspection_date": "2026-11-29",
+      "representative_url": "https://strengthlevel.com/strength-standards",
+      "schema_sample_url": "https://strengthlevel.com/strength-standards",
+      "navigation_observed": "Standards directory → exercise → age, bodyweight and sex comparisons. Calculators and training log share navigation.",
+      "commercial_model_observed": "Training log identified, revenue model unverified",
+      "editorial_decision": "Keep units and population explicit. Community-submitted lifts describe the dataset.",
+      "schema_sample": "none observed",
+      "brief_hypothesis_monthly_visits": 2900000,
+      "similarweb": {
+        "source": "https://www.similarweb.com/website/strengthlevel.com/",
+        "month": "October 2026",
+        "total_visits_estimate": 2900000,
+        "organic_share_pct": 66.08,
+        "channel_scope": "website",
+        "top_channel": "Organic Search",
+        "top_channel_share_pct": 66.08,
+        "top_countries": [
+          "United States",
+          "United Kingdom",
+          "Canada"
+        ],
+        "reported_keyword_count": 3200,
+        "top_keyword_examples": [
+          "1rm calculator",
+          "one rep max calculator",
+          "1 rep max calculator",
+          "strength calculator",
+          "strength level"
+        ]
+      },
+      "semrush": {
+        "source": "https://www.semrush.com/website/strengthlevel.com/overview/",
+        "month": null,
+        "total_visits_estimate": null,
+        "organic_search_traffic_estimate": null
+      },
+      "ranked_organic_pages_export": null,
+      "keyword_difficulty": null
+    },
+    {
+      "domain": "nasm.org",
+      "inspection_date": "2026-11-29",
+      "representative_url": "https://www.nasm.org/",
+      "schema_sample_url": "https://www.nasm.org/",
+      "navigation_observed": "Certification homepage → products and bundles. Training guidance serves readers preparing for professional education.",
+      "commercial_model_observed": "Courses and certifications",
+      "editorial_decision": "Use coaching vocabulary and keep commercial navigation contextual.",
+      "schema_sample": "Organization, FAQPage, WebPage, WebSite",
+      "brief_hypothesis_monthly_visits": 1900000,
+      "similarweb": {
+        "source": "https://www.similarweb.com/website/nasm.org/",
+        "month": "October 2026",
+        "total_visits_estimate": 1900000,
+        "organic_share_pct": null,
+        "channel_scope": "website",
+        "top_channel": "Direct",
+        "top_channel_share_pct": 51.43,
+        "top_countries": [
+          "United States",
+          "Canada",
+          "Pakistan"
+        ],
+        "reported_keyword_count": 7800,
+        "top_keyword_examples": [
+          "nasm",
+          "one rep max calculator",
+          "1rm calculator",
+          "nasm login",
+          "romanian deadlift"
+        ]
+      },
+      "semrush": {
+        "source": "https://www.semrush.com/website/nasm.org/overview/",
+        "month": "October 2026",
+        "total_visits_estimate": 1770000,
+        "organic_search_traffic_estimate": 1020000
+      },
+      "ranked_organic_pages_export": null,
+      "keyword_difficulty": null
+    },
+    {
+      "domain": "runrepeat.com",
+      "inspection_date": "2026-11-29",
+      "representative_url": "https://runrepeat.com/catalog/running-shoes",
+      "schema_sample_url": "https://runrepeat.com/catalog/running-shoes",
+      "navigation_observed": "Category → shoe → lab review, with filters for fit, use and specifications and adjacent buyer guides.",
+      "commercial_model_observed": "Deals and retailer links",
+      "editorial_decision": "Compare technologies on measured properties and method, with one URL per subject.",
+      "schema_sample": "ItemList, BreadcrumbList, WebPage",
+      "brief_hypothesis_monthly_visits": 5850000,
+      "similarweb": {
+        "source": "https://www.similarweb.com/website/runrepeat.com/",
+        "month": "October 2026",
+        "total_visits_estimate": 7000000,
+        "organic_share_pct": 61.65,
+        "channel_scope": "desktop",
+        "top_channel": "Organic Search",
+        "top_channel_share_pct": 61.65,
+        "top_countries": [
+          "United States",
+          "United Kingdom",
+          "Canada"
+        ],
+        "reported_keyword_count": 22900,
+        "top_keyword_examples": [
+          "runrepeat",
+          "run repeat",
+          "adidas",
+          "asics superblast 3",
+          "best running shoes"
+        ]
+      },
+      "semrush": {
+        "source": "https://www.semrush.com/website/runrepeat.com/overview/",
+        "month": "October 2026",
+        "total_visits_estimate": 5850000,
+        "organic_search_traffic_estimate": 3660000
+      },
+      "ranked_organic_pages_export": null,
+      "keyword_difficulty": null
+    },
+    {
+      "domain": "verywellfit.com",
+      "inspection_date": "2026-11-29",
+      "representative_url": "https://www.verywellfit.com/",
+      "schema_sample_url": "https://www.verywellfit.com/",
+      "navigation_observed": "Practice guides, workout explainers and equipment roundups are grouped by reader task. Search links point to individual answers.",
+      "commercial_model_observed": "Editorial commerce pages",
+      "editorial_decision": "Lead with the answer and distinguish instruction from a product recommendation.",
+      "schema_sample": "raw sample unavailable",
+      "brief_hypothesis_monthly_visits": 2430000,
+      "similarweb": {
+        "source": "https://www.similarweb.com/website/verywellfit.com/",
+        "month": "October 2026",
+        "total_visits_estimate": 1700000,
+        "organic_share_pct": 58.47,
+        "channel_scope": "desktop",
+        "top_channel": "Organic Search",
+        "top_channel_share_pct": 58.47,
+        "top_countries": [
+          "United States",
+          "Canada",
+          "United Kingdom"
+        ],
+        "reported_keyword_count": 33100,
+        "top_keyword_examples": [
+          "home workout gear",
+          "nutrition calculator",
+          "recipe nutrition calculator",
+          "yoga poses",
+          "recipe calorie calculator"
+        ]
+      },
+      "semrush": {
+        "source": "https://www.semrush.com/website/verywellfit.com/overview/",
+        "month": "October 2026",
+        "total_visits_estimate": 2430000,
+        "organic_search_traffic_estimate": 2370000
+      },
+      "ranked_organic_pages_export": null,
+      "keyword_difficulty": null
+    },
+    {
+      "domain": "musclewiki.com",
+      "inspection_date": "2026-11-29",
+      "representative_url": "https://musclewiki.com/",
+      "schema_sample_url": "https://musclewiki.com/",
+      "navigation_observed": "A visual muscle map leads into the exercise library. Search and an equipment-oriented generator are separate entry points.",
+      "commercial_model_observed": "App and API links, revenue mix unverified",
+      "editorial_decision": "Pair visual discovery with ordinary links to every exercise.",
+      "schema_sample": "raw sample unavailable",
+      "brief_hypothesis_monthly_visits": 1700000,
+      "similarweb": {
+        "source": "https://www.similarweb.com/website/musclewiki.com/",
+        "month": "October 2026",
+        "total_visits_estimate": 1700000,
+        "organic_share_pct": null,
+        "channel_scope": "website",
+        "top_channel": "Direct",
+        "top_channel_share_pct": 50.76,
+        "top_countries": [
+          "United States",
+          "India",
+          "Italy"
+        ],
+        "reported_keyword_count": 3500,
+        "top_keyword_examples": [
+          "musclewiki",
+          "muscle wiki",
+          "wiki muscle",
+          "musclewiki. com",
+          "musclewiki api"
+        ]
+      },
+      "semrush": {
+        "source": "https://www.semrush.com/website/musclewiki.com/overview/",
+        "month": "October 2026",
+        "total_visits_estimate": 1460000,
+        "organic_search_traffic_estimate": 311200
+      },
+      "ranked_organic_pages_export": null,
+      "keyword_difficulty": null
+    },
+    {
+      "domain": "exrx.net",
+      "inspection_date": "2026-11-29",
+      "representative_url": "https://exrx.net/Lists/Directory",
+      "schema_sample_url": "https://exrx.net/Lists/Directory",
+      "navigation_observed": "Exercise directory specified in brief. Raw directory access denied to the research crawler. Similarweb keywords include exercise and calculator terms.",
+      "commercial_model_observed": "Unverified",
+      "editorial_decision": "Treat the muscle-based directory as an architectural hypothesis.",
+      "schema_sample": "robots access denied",
+      "brief_hypothesis_monthly_visits": 462000,
+      "similarweb": {
+        "source": "https://www.similarweb.com/website/exrx.net/",
+        "month": "October 2026",
+        "total_visits_estimate": 462000,
+        "organic_share_pct": 40.35,
+        "channel_scope": "website",
+        "top_channel": "Organic Search",
+        "top_channel_share_pct": 40.35,
+        "top_countries": [
+          "United States",
+          "United Kingdom",
+          "Canada"
+        ],
+        "reported_keyword_count": 3000,
+        "top_keyword_examples": [
+          "1rm calculator",
+          "one rep max calculator",
+          "russian squat program",
+          "exrx",
+          "seated cable row"
+        ]
+      },
+      "semrush": {
+        "source": "https://www.semrush.com/website/exrx.net/overview/",
+        "month": null,
+        "total_visits_estimate": null,
+        "organic_search_traffic_estimate": null
+      },
+      "ranked_organic_pages_export": null,
+      "keyword_difficulty": null
+    },
+    {
+      "domain": "physiotutors.com",
+      "inspection_date": "2026-11-29",
+      "representative_url": "https://www.physiotutors.com/",
+      "schema_sample_url": "https://www.physiotutors.com/",
+      "navigation_observed": "Assessment resources join videos and PubMed links. Research reviews and a body overview link to learning products.",
+      "commercial_model_observed": "Membership, courses and e-books",
+      "editorial_decision": "Link a measurement description to its evidence and limitations.",
+      "schema_sample": "BreadcrumbList, Organization, WebPage, WebSite",
+      "brief_hypothesis_monthly_visits": 390000,
+      "similarweb": {
+        "source": "https://www.similarweb.com/website/physiotutors.com/",
+        "month": "October 2026",
+        "total_visits_estimate": 390300,
+        "organic_share_pct": 77.97,
+        "channel_scope": "website",
+        "top_channel": "Organic Search",
+        "top_channel_share_pct": 77.97,
+        "top_countries": [
+          "United States",
+          "Germany",
+          "Netherlands"
+        ],
+        "reported_keyword_count": 6200,
+        "top_keyword_examples": [
+          "обратные упражнения кегеля",
+          "physiotutors",
+          "load and shift test",
+          "quadrant test คือ",
+          "fuerza m3"
+        ]
+      },
+      "semrush": {
+        "source": "https://www.semrush.com/website/physiotutors.com/overview/",
+        "month": null,
+        "total_visits_estimate": null,
+        "organic_search_traffic_estimate": null
+      },
+      "ranked_organic_pages_export": null,
+      "keyword_difficulty": null
+    },
+    {
+      "domain": "squatuniversity.com",
+      "inspection_date": "2026-11-29",
+      "representative_url": "https://squatuniversity.com/",
+      "schema_sample_url": "https://squatuniversity.com/",
+      "navigation_observed": "Named author and a content directory connect books, tutorials, podcasts and seminars.",
+      "commercial_model_observed": "Books and seminars",
+      "editorial_decision": "Describe what a reader can observe during a movement and who authored the explanation.",
+      "schema_sample": "ImageGallery, Organization, WebSite",
+      "brief_hypothesis_monthly_visits": 211000,
+      "similarweb": {
+        "source": "https://www.similarweb.com/website/squatuniversity.com/",
+        "month": "September 2026",
+        "total_visits_estimate": 160600,
+        "organic_share_pct": 47.97,
+        "channel_scope": "desktop",
+        "top_channel": "Organic Search",
+        "top_channel_share_pct": 47.97,
+        "top_countries": [
+          "United States",
+          "Germany",
+          "Switzerland"
+        ],
+        "reported_keyword_count": 347,
+        "top_keyword_examples": [
+          "squat university",
+          "mcgill big 3",
+          "mc gill big 3",
+          "mcgill big three",
+          "mcgill big 3 core routine"
+        ]
+      },
+      "semrush": {
+        "source": "https://www.semrush.com/website/squatuniversity.com/overview/",
+        "month": "October 2026",
+        "total_visits_estimate": 86220,
+        "organic_search_traffic_estimate": 11270
+      },
+      "ranked_organic_pages_export": null,
+      "keyword_difficulty": null
+    },
+    {
+      "domain": "simplifaster.com",
+      "inspection_date": "2026-11-29",
+      "representative_url": "https://simplifaster.com/",
+      "schema_sample_url": "https://simplifaster.com/",
+      "navigation_observed": "Editorial articles, buyer guides, user guides and a separate equipment store connect technical education to procurement.",
+      "commercial_model_observed": "Equipment store",
+      "editorial_decision": "Explain equipment setup before comparing products.",
+      "schema_sample": "BreadcrumbList, Organization, WebPage, WebSite",
+      "brief_hypothesis_monthly_visits": 142000,
+      "similarweb": {
+        "source": "https://www.similarweb.com/website/simplifaster.com/",
+        "month": "October 2026",
+        "total_visits_estimate": 142200,
+        "organic_share_pct": 74.06,
+        "channel_scope": "website",
+        "top_channel": "Organic Search",
+        "top_channel_share_pct": 74.06,
+        "top_countries": [
+          "United States",
+          "Canada",
+          "Vietnam"
+        ],
+        "reported_keyword_count": 1600,
+        "top_keyword_examples": [
+          "gavangtv",
+          "cola tv",
+          "truc tiep bong da xoi lac",
+          "bulgarian split squat",
+          "bulgarian split squats"
+        ]
+      },
+      "semrush": {
+        "source": "https://www.semrush.com/website/simplifaster.com/overview/",
+        "month": null,
+        "total_visits_estimate": null,
+        "organic_search_traffic_estimate": null
+      },
+      "ranked_organic_pages_export": null,
+      "keyword_difficulty": null
+    },
+    {
+      "domain": "sportsmith.co",
+      "inspection_date": "2026-11-29",
+      "representative_url": "https://www.sportsmith.co/",
+      "schema_sample_url": "https://www.sportsmith.co/",
+      "navigation_observed": "A topic can contain an article, presentation or podcast. Premium tools include a conditioning calculator and exercise library.",
+      "commercial_model_observed": "Premium membership, courses and events",
+      "editorial_decision": "Use topics across formats. Give tools an indexable home.",
+      "schema_sample": "BreadcrumbList, WebPage, WebSite",
+      "brief_hypothesis_monthly_visits": 95000,
+      "similarweb": {
+        "source": "https://www.similarweb.com/website/sportsmith.co/",
+        "month": "October 2026",
+        "total_visits_estimate": 95300,
+        "organic_share_pct": 60.49,
+        "channel_scope": "website",
+        "top_channel": "Organic Search",
+        "top_channel_share_pct": 60.49,
+        "top_countries": [
+          "United States",
+          "Australia",
+          "India"
+        ],
+        "reported_keyword_count": 766,
+        "top_keyword_examples": [
+          "sportsmith",
+          "course training football at gym",
+          "athol thomson foot specialist raw stadia",
+          "vald counter moverment jump data",
+          "complex training rest periods"
+        ]
+      },
+      "semrush": {
+        "source": "https://www.semrush.com/website/sportsmith.co/overview/",
+        "month": null,
+        "total_visits_estimate": null,
+        "organic_search_traffic_estimate": null
+      },
+      "ranked_organic_pages_export": null,
+      "keyword_difficulty": null
+    },
+    {
+      "domain": "scienceforsport.com",
+      "inspection_date": "2026-11-29",
+      "representative_url": "https://www.scienceforsport.com/",
+      "schema_sample_url": "https://www.scienceforsport.com/",
+      "navigation_observed": "Courses and education are grouped by subject, including strength, recovery and technology and data.",
+      "commercial_model_observed": "Courses, certification and digest",
+      "editorial_decision": "Connect terminology, testing methods and research summaries.",
+      "schema_sample": "Course, BreadcrumbList, Organization, WebPage, WebSite",
+      "brief_hypothesis_monthly_visits": null,
+      "similarweb": {
+        "source": "https://www.similarweb.com/website/scienceforsport.com/",
+        "month": null,
+        "total_visits_estimate": null,
+        "organic_share_pct": null,
+        "channel_scope": null,
+        "top_channel": null,
+        "top_channel_share_pct": null,
+        "top_countries": [],
+        "reported_keyword_count": null,
+        "top_keyword_examples": []
+      },
+      "semrush": {
+        "source": "https://www.semrush.com/website/scienceforsport.com/overview/",
+        "month": null,
+        "total_visits_estimate": null,
+        "organic_search_traffic_estimate": null
+      },
+      "ranked_organic_pages_export": null,
+      "keyword_difficulty": null
+    },
+    {
+      "domain": "dcrainmaker.com",
+      "inspection_date": "2026-11-29",
+      "representative_url": "https://www.dcrainmaker.com/product-comparison-calculator",
+      "schema_sample_url": "https://www.dcrainmaker.com/product-comparison-calculator",
+      "navigation_observed": "Product comparison calculator and manufacturer/category review directories connect product detail and comparison.",
+      "commercial_model_observed": "Unverified in inspected sample",
+      "editorial_decision": "For future product comparisons, name firmware, measurement and reference device.",
+      "schema_sample": "partial HTML; schema undetermined",
+      "brief_hypothesis_monthly_visits": 416000,
+      "similarweb": {
+        "source": "https://www.similarweb.com/website/dcrainmaker.com/",
+        "month": "October 2026",
+        "total_visits_estimate": 772500,
+        "organic_share_pct": 43.77,
+        "channel_scope": "desktop",
+        "top_channel": "Organic Search",
+        "top_channel_share_pct": 43.77,
+        "top_countries": [
+          "United States",
+          "United Kingdom",
+          "France"
+        ],
+        "reported_keyword_count": 3500,
+        "top_keyword_examples": [
+          "dc rainmaker",
+          "dcrainmaker",
+          "garmin cirqa",
+          "fitbit edge",
+          "garmin edge 1060"
+        ]
+      },
+      "semrush": {
+        "source": "https://www.semrush.com/website/dcrainmaker.com/overview/",
+        "month": "October 2026",
+        "total_visits_estimate": 704950,
+        "organic_search_traffic_estimate": 91340
+      },
+      "ranked_organic_pages_export": null,
+      "keyword_difficulty": null
+    },
+    {
+      "domain": "acefitness.org",
+      "inspection_date": "2026-11-29",
+      "representative_url": "https://www.acefitness.org/resources/everyone/exercise-library/body-part/",
+      "schema_sample_url": "https://www.acefitness.org/resources/everyone/exercise-library/body-part/",
+      "navigation_observed": "The exercise library lets readers browse body part, equipment and difficulty and links to movement-specific details.",
+      "commercial_model_observed": "Certification and education offerings",
+      "editorial_decision": "Use equipment and region as attributes. Only maintain distinct editorial category pages.",
+      "schema_sample": "raw sample unavailable",
+      "brief_hypothesis_monthly_visits": 400000,
+      "similarweb": {
+        "source": "https://www.similarweb.com/website/acefitness.org/",
+        "month": "June 2026",
+        "total_visits_estimate": 680100,
+        "organic_share_pct": 39.35,
+        "channel_scope": "desktop",
+        "top_channel": "Organic Search",
+        "top_channel_share_pct": 39.35,
+        "top_countries": [
+          "United States",
+          "India",
+          "Singapore"
+        ],
+        "reported_keyword_count": 16500,
+        "top_keyword_examples": [
+          "bulgarian split squat",
+          "lateral raises",
+          "ace",
+          "lat pulldown",
+          "glute bridge"
+        ]
+      },
+      "semrush": {
+        "source": "https://www.semrush.com/website/acefitness.org/overview/",
+        "month": "October 2026",
+        "total_visits_estimate": 892820,
+        "organic_search_traffic_estimate": 411850
+      },
+      "ranked_organic_pages_export": null,
+      "keyword_difficulty": null
+    },
+    {
+      "domain": "sportsinjuryclinic.net",
+      "inspection_date": "2026-11-29",
+      "representative_url": "https://www.sportsinjuryclinic.net/",
+      "schema_sample_url": "https://www.sportsinjuryclinic.net/",
+      "navigation_observed": "Regional navigation breaks ankle, knee and foot into narrower locations and practical guides.",
+      "commercial_model_observed": "Products and rehabilitation resources",
+      "editorial_decision": "Regional vocabulary aids discovery. Symptom treatment is outside the v1 remit.",
+      "schema_sample": "BreadcrumbList, WebPage, WebSite",
+      "brief_hypothesis_monthly_visits": null,
+      "similarweb": {
+        "source": "https://www.similarweb.com/website/sportsinjuryclinic.net/",
+        "month": null,
+        "total_visits_estimate": null,
+        "organic_share_pct": null,
+        "channel_scope": null,
+        "top_channel": null,
+        "top_channel_share_pct": null,
+        "top_countries": [],
+        "reported_keyword_count": null,
+        "top_keyword_examples": []
+      },
+      "semrush": {
+        "source": "https://www.semrush.com/website/sportsinjuryclinic.net/overview/",
+        "month": null,
+        "total_visits_estimate": null,
+        "organic_search_traffic_estimate": null
+      },
+      "ranked_organic_pages_export": null,
+      "keyword_difficulty": null
+    },
+    {
+      "domain": "functionalmovement.com",
+      "inspection_date": "2026-11-29",
+      "representative_url": "https://functionalmovement.com/articles/754/introduction_to_the_motor_control_screen",
+      "schema_sample_url": "https://www.functionalmovement.com/learn/fms-level-1",
+      "navigation_observed": "An official screen article connects an assessment to course materials, an author and a named testing kit.",
+      "commercial_model_observed": "Courses, certification and testing kits",
+      "editorial_decision": "Keep proprietary test names and versions distinct from generic protocols.",
+      "schema_sample": "course page shell; schema undetermined",
+      "brief_hypothesis_monthly_visits": null,
+      "similarweb": {
+        "source": "https://www.similarweb.com/website/functionalmovement.com/",
+        "month": null,
+        "total_visits_estimate": null,
+        "organic_share_pct": null,
+        "channel_scope": null,
+        "top_channel": null,
+        "top_channel_share_pct": null,
+        "top_countries": [],
+        "reported_keyword_count": null,
+        "top_keyword_examples": []
+      },
+      "semrush": {
+        "source": "https://www.semrush.com/website/functionalmovement.com/overview/",
+        "month": null,
+        "total_visits_estimate": null,
+        "organic_search_traffic_estimate": null
+      },
+      "ranked_organic_pages_export": null,
+      "keyword_difficulty": null
+    },
+    {
+      "domain": "sportstechx.com",
+      "inspection_date": "2026-11-29",
+      "representative_url": "https://www.sportstechx.com/",
+      "schema_sample_url": "https://www.sportstechx.com/",
+      "navigation_observed": "Founder/investor navigation leads to reports, data products and a newsletter.",
+      "commercial_model_observed": "Business intelligence products",
+      "editorial_decision": "Use cases and technology types are more relevant to our reader than funding news.",
+      "schema_sample": "Organization, PostalAddress",
+      "brief_hypothesis_monthly_visits": null,
+      "similarweb": {
+        "source": "https://www.similarweb.com/website/sportstechx.com/",
+        "month": null,
+        "total_visits_estimate": null,
+        "organic_share_pct": null,
+        "channel_scope": null,
+        "top_channel": null,
+        "top_channel_share_pct": null,
+        "top_countries": [],
+        "reported_keyword_count": null,
+        "top_keyword_examples": []
+      },
+      "semrush": {
+        "source": "https://www.semrush.com/website/sportstechx.com/overview/",
+        "month": null,
+        "total_visits_estimate": null,
+        "organic_search_traffic_estimate": null
+      },
+      "ranked_organic_pages_export": null,
+      "keyword_difficulty": null
+    },
+    {
+      "domain": "strn.co",
+      "inspection_date": "2026-11-29",
+      "representative_url": "https://strn.co/",
+      "schema_sample_url": "https://strn.co/",
+      "navigation_observed": "Resources connect news, podcasts, special interest groups, a quality theme and a vision whitepaper.",
+      "commercial_model_observed": "Membership and events",
+      "editorial_decision": "Organise validation evidence by device, metric and setting.",
+      "schema_sample": "none observed",
+      "brief_hypothesis_monthly_visits": null,
+      "similarweb": {
+        "source": "https://www.similarweb.com/website/strn.co/",
+        "month": null,
+        "total_visits_estimate": null,
+        "organic_share_pct": null,
+        "channel_scope": null,
+        "top_channel": null,
+        "top_channel_share_pct": null,
+        "top_countries": [],
+        "reported_keyword_count": null,
+        "top_keyword_examples": []
+      },
+      "semrush": {
+        "source": "https://www.semrush.com/website/strn.co/overview/",
+        "month": null,
+        "total_visits_estimate": null,
+        "organic_search_traffic_estimate": null
+      },
+      "ranked_organic_pages_export": null,
+      "keyword_difficulty": null
+    },
+    {
+      "domain": "kenhub.com",
+      "inspection_date": "2026-11-29",
+      "representative_url": "https://www.kenhub.com/en/library/education/the-human-anatomy",
+      "schema_sample_url": "https://www.kenhub.com/en/library/education/the-human-anatomy",
+      "navigation_observed": "Anatomy library → region → named structure. Contents, author/reviewer metadata and video accompany the overview.",
+      "commercial_model_observed": "Learning courses and subscription",
+      "editorial_decision": "A named movement or joint can anchor several test and exercise links.",
+      "schema_sample": "LearningResource, Article, Person, VideoObject, BreadcrumbList",
+      "brief_hypothesis_monthly_visits": null,
+      "similarweb": {
+        "source": "https://www.similarweb.com/website/kenhub.com/",
+        "month": "September 2026",
+        "total_visits_estimate": 3300000,
+        "organic_share_pct": 70.49,
+        "channel_scope": "desktop",
+        "top_channel": "Organic Search",
+        "top_channel_share_pct": 70.49,
+        "top_countries": [
+          "United States",
+          "Mexico",
+          "Brazil"
+        ],
+        "reported_keyword_count": 108000,
+        "top_keyword_examples": [
+          "kenhub",
+          "sistema nervioso",
+          "sistema nervioso central",
+          "sistema respiratorio",
+          "pelvis"
+        ]
+      },
+      "semrush": {
+        "source": "https://www.semrush.com/website/kenhub.com/overview/",
+        "month": null,
+        "total_visits_estimate": null,
+        "organic_search_traffic_estimate": null
+      },
+      "ranked_organic_pages_export": null,
+      "keyword_difficulty": null
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+---
+import Layout from "../components/Layout.astro";
+import Directory from "../components/Directory.astro";
+---
+
+<Layout
+  title="Movement Science Library Index"
+  description="Browse and filter all Sportnovation protocols, movement guides, research notes and calculators by discipline."
+  type="CollectionPage"
+  crumbs={[{ name: "Library", url: "/library/" }]}
+>
+  <div class="wrap inner">
+    <div class="eyebrow">
+      <i></i> Subject index
+    </div>
+    <h1>
+      Library index<span class="signal">.</span>
+    </h1>
+    <p class="lead">
+      Browse every protocol, guide and calculator, or narrow the index to a discipline.
+    </p>
+    <Directory mode="library" />
+  </div>
+</Layout>

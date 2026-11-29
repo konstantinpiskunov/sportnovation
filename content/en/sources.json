@@ -1,0 +1,202 @@
+{
+  "lunge": {
+    "title": "Reliability and validity of a weight-bearing measure of ankle dorsiflexion range of motion",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/23997389/",
+    "detail": "Chisholm et al. examined different scoring approaches in participants with ankle injury or dysfunction."
+  },
+  "ankle-measures": {
+    "title": "Reliability of three measures of ankle dorsiflexion range of motion",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/22666642/",
+    "detail": "A primary study comparing a tape measure, inclinometer and goniometer during a weight-bearing lunge."
+  },
+  "ankle-techniques": {
+    "title": "Measurement of ankle dorsiflexion with active and passive techniques in multiple positions",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/21828385/",
+    "detail": "Krause et al. compared five measurement conditions in healthy adults."
+  },
+  "ohs": {
+    "title": "Observational screening of medial knee displacement in the overhead squat",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/27834577/",
+    "detail": "Post et al. compared observer ratings during overhead squats with motion-analysis measurements."
+  },
+  "single-squat": {
+    "title": "Performance on the single-leg squat task indicates hip abductor muscle function",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/21335344/",
+    "detail": "Crossley et al. studied clinician ratings and selected muscle function measures in asymptomatic adults."
+  },
+  "single-squat-foot": {
+    "title": "The single leg squat test and the contribution of foot and ankle measures",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8016417/",
+    "detail": "An observational study of clinical ankle and foot measures in groups defined by single-leg squat performance."
+  },
+  "star": {
+    "title": "Interrater reliability of the Star Excursion Balance Test",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/24067151/",
+    "detail": "Gribble et al. measured three floor-reach directions after practice in healthy volunteers."
+  },
+  "yfit": {
+    "title": "The Youth Fitness International Test battery",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/39577493/",
+    "detail": "The international YFIT consensus paper includes the standing long jump protocol for children and adolescents."
+  },
+  "long-jump": {
+    "title": "Optimum take-off angle in the standing long jump",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/15949583/",
+    "detail": "Wakai and Linthorne separated take-off, flight and landing contributions in a small experimental study."
+  },
+  "chair": {
+    "title": "30-Second Chair Stand assessment",
+    "url": "https://www.cdc.gov/steadi/media/pdfs/STEADI-Assessment-30Sec-508.pdf",
+    "detail": "Official CDC STEADI field instructions and scoring sheet for older adults."
+  },
+  "chair-validation": {
+    "title": "A 30-second chair-stand test as a measure of lower-body strength in older adults",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/10380242/",
+    "detail": "Jones, Rikli and Beam studied the chair-stand test in community-residing older adults."
+  },
+  "balance": {
+    "title": "The 4-Stage Balance Test",
+    "url": "https://www.cdc.gov/steadi/media/pdfs/STEADI-Assessment-4Stage-508.pdf",
+    "detail": "CDC STEADI demonstration, timing and stopping instructions for supervised assessment."
+  },
+  "asymmetry": {
+    "title": "Interlimb asymmetries and the need for an individual approach to analysis",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/33587548/",
+    "detail": "Bishop et al. examined individual differences in the magnitude and direction of asymmetry across tasks."
+  },
+  "asymmetry-method": {
+    "title": "Calculating inter-limb differences from bilateral and unilateral tests",
+    "url": "https://eprints.chi.ac.uk/id/eprint/3265/",
+    "detail": "Bishop and colleagues explain how the calculation and choice of reference affect asymmetry scores."
+  },
+  "valgus": {
+    "title": "Variability in 3D hip and knee kinematics during a single-limb squat",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/31809631/",
+    "detail": "A secondary analysis of original measurements in women with patellofemoral pain and visually classified dynamic knee valgus."
+  },
+  "monocular-squat": {
+    "title": "Validity of a pose estimation model for measuring single-leg squat kinematics",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/36198251/",
+    "detail": "A validation study compared measurements from 2D video and 3D analysis in adolescent athletes."
+  },
+  "camera-direction": {
+    "title": "Effect of video camera angle on the detection of compensatory movements",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10745052/",
+    "detail": "An experiment testing whether the viewing angle affects observation of selected bodyweight exercises."
+  },
+  "hip-position": {
+    "title": "Reliability of hip rotation range of motion in supine and seated positions",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/29364046/",
+    "detail": "A study comparing measurement reliability in two hip rotation assessment positions."
+  },
+  "hip-pelvis": {
+    "title": "Reliability of hip internal rotation measurement using a digital inclinometer",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/24912575/",
+    "detail": "The examiners monitored the pelvis while measuring the hip. The paper specifies the tested position and method."
+  },
+  "shoulder-stabilise": {
+    "title": "Glenohumeral internal rotation measurements differ with stabilisation technique",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/23015864/",
+    "detail": "A study comparing the influence of stabilisation on passive shoulder internal rotation measurements."
+  },
+  "shoulder-athletes": {
+    "title": "Clinical measures of shoulder mobility in the professional baseball player",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC1088341/",
+    "detail": "The investigators specify how they positioned the arm, scapula and goniometer when studying professional players."
+  },
+  "foot-program": {
+    "title": "Foot and Ankle Conditioning Program",
+    "url": "https://orthoinfo.aaos.org/en/recovery/foot-and-ankle-conditioning-program/",
+    "detail": "American Academy of Orthopaedic Surgeons guidance on calf and ankle exercises."
+  },
+  "calf-stretch": {
+    "title": "Calf stretching in non-weight bearing versus weight bearing",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/21181639/",
+    "detail": "A primary study comparing calf stretching positions and changes in ankle dorsiflexion."
+  },
+  "heel-position": {
+    "title": "Foot starting position and calf-raise test outcomes",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/38905944/",
+    "detail": "A randomised crossover experiment testing the effect of starting position on calf-raise test results."
+  },
+  "shoulder-program": {
+    "title": "Rotator Cuff and Shoulder Conditioning Program",
+    "url": "https://orthoinfo.aaos.org/en/recovery/rotator-cuff-and-shoulder-conditioning-program/",
+    "detail": "American Academy of Orthopaedic Surgeons instructions for shoulder stretching and strengthening."
+  },
+  "shoulder-stretch": {
+    "title": "A randomised controlled comparison of stretching procedures for posterior shoulder tightness",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/17416125/",
+    "detail": "McClure et al. compared stretching approaches using shoulder internal rotation as an outcome."
+  },
+  "shoulder-emg": {
+    "title": "Shoulder abduction angle, band resistance and muscle activity during external rotation",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/41559205/",
+    "detail": "An electromyography study of band external rotation with different upper-arm positions and resistance levels."
+  },
+  "opencap": {
+    "title": "OpenCap: Human movement dynamics from smartphone videos",
+    "url": "https://doi.org/10.1371/journal.pcbi.1011462",
+    "detail": "Uhlrich et al., PLOS Computational Biology, 2023. The original system and laboratory validation."
+  },
+  "blazepose": {
+    "title": "BlazePose: On-device real-time body pose tracking",
+    "url": "https://arxiv.org/abs/2006.10204",
+    "detail": "The development team's original technical preprint on a real-time pose estimation model."
+  },
+  "model-card": {
+    "title": "MediaPipe BlazePose GHUM 3D model card",
+    "url": "https://storage.googleapis.com/mediapipe-assets/Model%20Card%20BlazePose%20GHUM%203D.pdf",
+    "detail": "Google's technical documentation of landmark definitions, intended uses and limitations."
+  },
+  "jump-force": {
+    "title": "Analysis of standing vertical jumps using a force platform",
+    "url": "https://doi.org/10.1119/1.1397460",
+    "detail": "Linthorne's experimental force-platform analysis explains the mechanics of vertical jumping."
+  },
+  "dual-plate": {
+    "title": "Validity of a dual-force plate for assessing countermovement jump performance",
+    "url": "https://doi.org/10.3390/s24175748",
+    "detail": "An experimental comparison of jump measurements from a dual-plate system and a reference platform."
+  },
+  "jump-comparison": {
+    "title": "Three different methods of calculating vertical jump height from force platform data",
+    "url": "https://doi.org/10.1080/10913670802349766",
+    "detail": "Moir compared height estimates obtained with different force-platform calculation methods."
+  },
+  "foster": {
+    "title": "A new approach to monitoring exercise training",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/11708692/",
+    "detail": "Foster et al. evaluated session ratings of perceived exertion as a way to describe training load."
+  },
+  "familiarisation": {
+    "title": "Influence of familiarisation on jump and sprint performance reliability",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/15142028/",
+    "detail": "A study of familiarisation during repeated vertical jump and sprint assessments in physically active men."
+  },
+  "bland": {
+    "title": "Statistical methods for assessing agreement between two methods of clinical measurement",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/2868172/",
+    "detail": "Bland and Altman's original method-comparison paper."
+  },
+  "bland-repeated": {
+    "title": "Agreement between methods with multiple observations per individual",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/17613642/",
+    "detail": "Bland and Altman extend agreement analysis to designs containing repeated observations."
+  },
+  "hopkins": {
+    "title": "Measures of reliability in sports medicine and science",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/10907753/",
+    "detail": "Hopkins explains repeatability, typical error and systematic differences between trials."
+  },
+  "tool-bishop": {
+    "title": "Using unilateral strength, power and reactive strength tests to detect the magnitude and direction of asymmetry: a test-retest design",
+    "detail": "Bishop et al. • Sports, 2019 • Original research",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/30836623/"
+  },
+  "tool-plisky": {
+    "title": "The reliability of an instrumented device for measuring components of the Star Excursion Balance Test",
+    "detail": "Plisky et al. • North American Journal of Sports Physical Therapy, 2009 • Original research",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2953327/"
+  }
+}

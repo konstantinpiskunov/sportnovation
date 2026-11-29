@@ -1,0 +1,27 @@
+---
+import Layout from "../../../components/Layout.astro";
+import EntryList from "../../../components/EntryList.astro";
+import { liveCategories, members } from "../../../lib/catalog";
+export const getStaticPaths = () =>
+  liveCategories.map((category) => ({ params: { category: category.slug }, props: { category } }));
+const { category } = Astro.props;
+---
+
+<Layout
+  title={`${category.name} Protocols`}
+  description={category.summary}
+  type="CollectionPage"
+  crumbs={[
+    { name: "Functional testing", url: "/testing/" },
+    { name: category.name, url: Astro.url.pathname },
+  ]}
+>
+  <div class="wrap inner">
+    <div class="eyebrow">
+      <i></i> Testing category
+    </div>
+    <h1 class="title-mark">{category.name}</h1>
+    <p class="lead">{category.summary}</p>
+    <EntryList items={members("testing").filter((e) => e.category === category.slug)} />
+  </div>
+</Layout>

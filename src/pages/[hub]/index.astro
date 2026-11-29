@@ -1,0 +1,48 @@
+---
+import Layout from "../../components/Layout.astro";
+import EntryList from "../../components/EntryList.astro";
+import Icon from "../../components/Icon.astro";
+import { liveHubs, liveCategories, members } from "../../lib/catalog";
+export const getStaticPaths = () =>
+  liveHubs.map((hub) => ({ params: { hub: hub.slug }, props: { hub } }));
+const { hub } = Astro.props;
+const items = members(hub.slug);
+---
+
+<Layout
+  title={hub.name}
+  description={hub.summary}
+  type="CollectionPage"
+  crumbs={[
+    { name: "Library", url: "/library/" },
+    { name: hub.name, url: `/${hub.slug}/` },
+  ]}
+>
+  <div class="wrap inner">
+    <div class="eyebrow">
+      <Icon name={hub.icon} /> Discipline index
+    </div>
+    <h1 class="title-mark">{hub.name}</h1>
+    <p class="lead">{hub.summary}</p>
+    {hub.slug === "testing" && (
+      <nav class="category-links" aria-label="Test categories">
+        {liveCategories.map((c) => (
+          <a href={`/testing/category/${c.slug}/`}>{c.name}</a>
+        ))}
+      </nav>
+    )}
+    <div class="subhead">
+      <h2>
+        {hub.slug === "testing"
+          ? "Test protocols"
+          : hub.slug === "tools"
+            ? "Available calculators"
+            : "In this discipline"}
+      </h2>
+      <span>
+        {items.length} {hub.unit}
+      </span>
+    </div>
+    <EntryList items={items} />
+  </div>
+</Layout>
